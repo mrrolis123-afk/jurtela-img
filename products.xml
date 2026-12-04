@@ -8345,8 +8345,8 @@ Not compatible with Model Y Juniper, Cybertruck or other car brands. Use with a 
     </colours>
   </product>
   <product>
-    <category-id><![CDATA[JT-17225]]></category-id>
-    <category-name><![CDATA[Rankdarbiams]]></category-name>
+    <category-id><![CDATA[JT-21388]]></category-id>
+    <category-name><![CDATA[Papuošalų gamybai, vėrimui]]></category-name>
     <title><![CDATA[WOOPIE lydomų karoliukų rinkinys su šablonais lagaminėlyje, 5 mm]]></title>
     <title-lv><![CDATA[WOOPIE kausējamo pērlīšu komplekts ar veidnēm koferītī, 5 mm]]></title-lv>
     <title-ee><![CDATA[WOOPIE triigitavate helmeste komplekt šabloonidega kohvris, 5 mm]]></title-ee>
@@ -8369,9 +8369,9 @@ Not compatible with Model Y Juniper, Cybertruck or other car brands. Use with a 
         </values>
       </property>
       <property>
-        <id><![CDATA[Priemonės siuvinėjimui ir vėrimui]]></id>
+        <id><![CDATA[Tipas]]></id>
         <values>
-          <value><![CDATA[Kita]]></value>
+          <value><![CDATA[Kūrybiniai rinkiniai]]></value>
         </values>
       </property>
     </properties>
@@ -8662,8 +8662,8 @@ Not compatible with Model Y Juniper, Cybertruck or other car brands. Use with a 
     </colours>
   </product>
   <product>
-    <category-id><![CDATA[JT-17225]]></category-id>
-    <category-name><![CDATA[Rankdarbiams]]></category-name>
+    <category-id><![CDATA[JT-21388]]></category-id>
+    <category-name><![CDATA[Papuošalų gamybai, vėrimui]]></category-name>
     <title><![CDATA[WOOPIE kūrybinis rinkinys „Kačiuko rankinė“ siuvimui ir dekoravimui, 50+ dalių]]></title>
     <title-lv><![CDATA[WOOPIE radošais komplekts „Kaķēna somiņa“ šūšanai un dekorēšanai, 50+ daļas]]></title-lv>
     <title-ee><![CDATA[WOOPIE loovkomplekt „Kassipoja käekott“ õmblemiseks ja kaunistamiseks, 50+ osa]]></title-ee>
@@ -8686,9 +8686,9 @@ Not compatible with Model Y Juniper, Cybertruck or other car brands. Use with a 
         </values>
       </property>
       <property>
-        <id><![CDATA[Priemonės siuvinėjimui ir vėrimui]]></id>
+        <id><![CDATA[Tipas]]></id>
         <values>
-          <value><![CDATA[Priemonės siuvimui]]></value>
+          <value><![CDATA[Kūrybiniai rinkiniai]]></value>
         </values>
       </property>
     </properties>
