@@ -29768,81 +29768,6 @@ Not compatible with Model Y Juniper, Cybertruck or other car brands. Use with a 
   <product>
     <category-id><![CDATA[JT-4100]]></category-id>
     <category-name><![CDATA[Kepimo indai, popierius, formos]]></category-name>
-    <title><![CDATA[Kepimo skarda Hendi 808207, aliuminis, 60 x 40 cm, 3 briaunos]]></title>
-    <title-lv><![CDATA[Cepešanas plāts Hendi 808207, alumīnijs, 60 x 40 cm, 3 malas]]></title-lv>
-    <title-ee><![CDATA[Küpsetusplaat Hendi 808207, alumiinium, 60 x 40 cm, 3 serva]]></title-ee>
-    <title-en><![CDATA[Baking tray Hendi 808207, aluminium, 60 x 40 cm, 3 rims]]></title-en>
-    <long-description><![CDATA[<p>Hendi aliumininė kepimo skarda, skirta kepti duoną, pyragus ir kitus kepinius. Lygus paviršius leidžia patogiai paruošti ir kepti įvairius gaminius.</p><p>Skarda turi tris iškeltus kraštus, o ją galima naudoti orkaitėje.</p><p>Gaminta iš aliuminio, todėl lengva ir patogi naudoti kasdien.</p><p>Specifikacijos: matmenys 600 x 400 mm, aukštis 18 mm, medžiaga aliuminis, gamintojo kodas 808207.</p><p>Komplekte: kepimo skarda, instrukcija lenkų kalba.</p>]]></long-description>
-    <long-description-lv><![CDATA[<p>Hendi alumīnija cepešanas plāts maizes, kūku un citu izcepumu gatavošanai. Gluda virsma ļauj ērti sagatavot un cept dažādus izstrādājumus.</p><p>Plātij ir trīs paaugstinātas malas, un to var izmantot cepeškrāsnī.</p><p>Izgatavota no alumīnija, tāpēc ir viegla un ērti lietojama ikdienā.</p><p>Specifikācijas: izmēri 600 x 400 mm, augstums 18 mm, materiāls alumīnijs, ražotāja kods 808207.</p><p>Komplektā: cepešanas plāts, instrukcija poļu valodā.</p>]]></long-description-lv>
-    <long-description-ee><![CDATA[<p>Hendi alumiiniumist küpsetusplaat leiva, kookide ja muude küpsetiste valmistamiseks. Sile pind võimaldab mugavalt valmistada ja küpsetada erinevaid tooteid.</p><p>Plaadil on kolm kõrgendatud serva ja seda saab kasutada ahjus.</p><p>Valmistatud alumiiniumist, seega on kerge ja igapäevaselt mugav kasutada.</p><p>Tehnilised andmed: mõõtmed 600 x 400 mm, kõrgus 18 mm, materjal alumiinium, tootja kood 808207.</p><p>Komplektis: küpsetusplaat, poolakeelne juhend.</p>]]></long-description-ee>
-    <long-description-en><![CDATA[<p>Hendi aluminium baking tray for making bread, cakes and other baked goods. The smooth surface makes it easy to prepare and bake a variety of products.</p><p>The tray has three raised rims and can be used in an oven.</p><p>It is made of aluminium, so it is light and convenient for everyday use.</p><p>Specifications: dimensions 600 x 400 mm, height 18 mm, material aluminium, manufacturer code 808207.</p><p>In the box: baking tray, instruction in Polish.</p>]]></long-description-en>
-    <manufacturer-name><![CDATA[HENDI B.V.]]></manufacturer-name>
-    <manufacturer-address><![CDATA[Innovatielaan 6, 6745 XW De Klomp, Netherlands]]></manufacturer-address>
-    <manufacturer-email><![CDATA[hendi@hendi.eu]]></manufacturer-email>
-    <representative-name><![CDATA[HENDI B.V.]]></representative-name>
-    <representative-address><![CDATA[Innovatielaan 6, 6745 XW De Klomp, Netherlands]]></representative-address>
-    <representative-email><![CDATA[hendi@hendi.eu]]></representative-email>
-    <properties>
-      <property>
-        <id><![CDATA[Prekės ženklas]]></id>
-        <values>
-          <value><![CDATA[Hendi]]></value>
-        </values>
-      </property>
-      <property>
-        <id><![CDATA[Tipas]]></id>
-        <values>
-          <value><![CDATA[Kepimo skardos]]></value>
-        </values>
-      </property>
-      <property>
-        <id><![CDATA[Medžiaga]]></id>
-        <values>
-          <value><![CDATA[Aliuminis]]></value>
-        </values>
-      </property>
-      <property>
-        <id><![CDATA[Ilgis]]></id>
-        <values>
-          <value><![CDATA[60]]></value>
-        </values>
-      </property>
-      <property>
-        <id><![CDATA[Plotis]]></id>
-        <values>
-          <value><![CDATA[40]]></value>
-        </values>
-      </property>
-      <property>
-        <id><![CDATA[Aukštis]]></id>
-        <values>
-          <value><![CDATA[1.8]]></value>
-        </values>
-      </property>
-    </properties>
-    <colours>
-      <colour>
-        <images>
-          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/8711369808207_s1.jpg</url></image>
-        </images>
-        <modifications>
-          <modification>
-            <weight>5.000</weight>
-            <length>0.274</length>
-            <height>0.164</height>
-            <width>0.274</width>
-            <attributes>
-              <barcodes><barcode><![CDATA[8711369808207]]></barcode></barcodes>
-              <supplier-code><![CDATA[HP-1003219]]></supplier-code>
-            </attributes>
-          </modification>
-        </modifications>
-      </colour>
-    </colours>
-  </product>
-  <product>
-    <category-id><![CDATA[JT-4100]]></category-id>
-    <category-name><![CDATA[Kepimo indai, popierius, formos]]></category-name>
     <title><![CDATA[Kepimo skarda Hendi, aliuminis, 60 x 40 x 1 cm, iki 260 °C, sidabrinė]]></title>
     <title-lv><![CDATA[Cepešanas plāts Hendi, alumīnijs, 60 x 40 x 1 cm, līdz 260 °C, sudraba]]></title-lv>
     <title-ee><![CDATA[Küpsetusplaat Hendi, alumiinium, 60 x 40 x 1 cm, kuni 260 °C, hõbedane]]></title-ee>
@@ -30659,6 +30584,1381 @@ Not compatible with Model Y Juniper, Cybertruck or other car brands. Use with a 
             <attributes>
               <barcodes><barcode><![CDATA[4062859943293]]></barcode></barcodes>
               <supplier-code><![CDATA[HP-1020861]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-71]]></category-id>
+    <category-name><![CDATA[Spausdintuvai]]></category-name>
+    <title><![CDATA[Mini terminis spausdintuvas IKONKA su Bluetooth, USB-C, 57 x 30 mm popierius, baltas]]></title>
+    <title-lv><![CDATA[Mini termiskais printeris IKONKA ar Bluetooth, USB-C, papīrs 57 x 30 mm, balts]]></title-lv>
+    <title-ee><![CDATA[Mini termoprinter IKONKA Bluetoothiga, USB-C, paber 57 x 30 mm, valge]]></title-ee>
+    <title-en><![CDATA[Mini thermal printer IKONKA with Bluetooth, USB-C, 57 x 30 mm paper, white]]></title-en>
+    <long-description><![CDATA[<p>Mini nešiojamas terminis spausdintuvas su Bluetooth ryšiu. Spausdinama iš telefono per programėlę Luck Jingle (iOS ir Android). Spausdintuvui reikalingas tik terminis popierius, rašalo ar kasečių nereikia.</p><p>Atspausdintą piešinį galima nuspalvinti ir perkelti naudojant perkėlimo popierių. Įmontuotas akumuliatorius (1200 mAh, 3,7 V) kraunamas per USB-C jungtį. LED indikatorius rodo, kad prietaisas įjungtas, kraunamas, baigėsi popierius, atidarytas dangtelis arba senka baterija.</p><p>Techniniai duomenys: spalva balta, korpusas iš plastiko, terminė spauda, popieriaus dydis 57 x 30 mm, maitinimas 5 V 1 A, darbo temperatūra nuo 0 °C iki 40 °C. Spausdintuvo matmenys (plotis x aukštis x gylis) 8 x 8 x 4,2 cm, svoris 0,17 kg.</p><p>Komplekte: terminis spausdintuvas, popieriaus ritinėlis, 40 perkėlimo popieriaus lapelių (7 x 5 cm), 2 USB-C laidai, naudojimo instrukcija.</p><p>Prieš naudodami susipažinkite su naudojimo instrukcija. Produktas netinka vaikams iki 6 metų. Naudokite tik prižiūrint suaugusiam asmeniui. Apsaugokite prietaisą nuo vandens ir drėgmės. Neįkiškite pirštų ar daiktų į popieriaus padavimo angą. Naudokite tik pridedamus priedus. Nemodifikuokite ir nenaudokite sugadinto prietaiso.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Mazs portatīvs termiskais printeris ar Bluetooth savienojumu. Drukāšana notiek no tālruņa, izmantojot lietotni Luck Jingle (iOS un Android). Printerim vajadzīgs tikai termopapīrs, tinte vai kasetnes nav nepieciešamas.</p><p>Izdrukāto zīmējumu var iekrāsot un pārnest, izmantojot pārneses papīru. Iebūvētais akumulators (1200 mAh, 3,7 V) tiek uzlādēts caur USB-C pieslēgvietu. LED indikators rāda, ka ierīce ir ieslēgta, tiek uzlādēta, beidzies papīrs, atvērts vāks vai zems akumulatora uzlādes līmenis.</p><p>Tehniskie dati: krāsa balta, korpuss no plastmasas, termodruka, papīra izmērs 57 x 30 mm, barošana 5 V 1 A, darba temperatūra no 0 °C līdz 40 °C. Printera izmēri (platums x augstums x dziļums) 8 x 8 x 4,2 cm, svars 0,17 kg.</p><p>Komplektācija: termiskais printeris, papīra rullis, 40 pārneses papīra lapas (7 x 5 cm), 2 USB-C kabeļi, lietošanas instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Izstrādājums nav piemērots bērniem līdz 6 gadu vecumam. Lietojiet tikai pieaugušā uzraudzībā. Sargājiet ierīci no ūdens un mitruma. Nebāziet pirkstus vai priekšmetus papīra padeves atverē. Izmantojiet tikai komplektā iekļautos piederumus. Nepārveidojiet un nelietojiet bojātu ierīci.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Väike kaasaskantav termoprinter Bluetooth-ühendusega. Printimine toimub telefonist rakenduse Luck Jingle kaudu (iOS ja Android). Printer vajab ainult termopaberit, tinti ega kassette pole vaja.</p><p>Prinditud joonist saab värvida ja kanda üle ülekandepaberi abil. Sisseehitatud aku (1200 mAh, 3,7 V) laetakse USB-C pesa kaudu. LED-indikaator näitab, et seade on sisse lülitatud, laeb, paber on otsas, kaas on avatud või aku on peaaegu tühi.</p><p>Tehnilised andmed: värv valge, korpus plastist, termoprint, paberi suurus 57 x 30 mm, toide 5 V 1 A, töötemperatuur 0 °C kuni 40 °C. Printeri mõõdud (laius x kõrgus x sügavus) 8 x 8 x 4,2 cm, kaal 0,17 kg.</p><p>Komplektis: termoprinter, paberirull, 40 ülekandepaberi lehte (7 x 5 cm), 2 USB-C kaablit, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Toode ei sobi alla 6-aastastele lastele. Kasutage ainult täiskasvanu järelevalve all. Kaitske seadet vee ja niiskuse eest. Ärge pistke sõrmi ega esemeid paberi sisestusavasse. Kasutage ainult kaasasolevaid tarvikuid. Ärge muutke seadet ega kasutage kahjustatud seadet.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Small portable thermal printer with Bluetooth connection. Printing is done from a phone using the Luck Jingle app (iOS and Android). The printer uses thermal paper only, so no ink or cartridges are needed.</p><p>A printed design can be coloured in and transferred using transfer paper. The built-in battery (1200 mAh, 3.7 V) is charged via a USB-C port. The LED indicator shows when the device is on, charging, out of paper, has an open cover or a low battery.</p><p>Specifications: colour white, plastic housing, thermal printing, paper size 57 x 30 mm, power supply 5 V 1 A, operating temperature 0 °C to 40 °C. Printer dimensions (width x height x depth) 8 x 8 x 4.2 cm, weight 0.17 kg.</p><p>In the box: thermal printer, paper roll, 40 transfer paper sheets (7 x 5 cm), 2 USB-C cables, instruction manual.</p><p>Read the instructions before use. Not suitable for children under 6 years. Use only under adult supervision. Protect the device from water and moisture. Do not insert fingers or objects into the paper feed slot. Use only the supplied accessories. Do not modify the device and do not use it if damaged.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Mini spausdintuvas]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[WiFi]]></id>
+        <values>
+          <value><![CDATA[Nėra]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Spausdinimo raiška]]></id>
+        <values>
+          <value><![CDATA[Nenurodyta]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Operacinė sistema]]></id>
+        <values>
+          <value><![CDATA[iOS, Android]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Jungties tipas]]></id>
+        <values>
+          <value><![CDATA[Bluetooth]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Spalva]]></id>
+        <values>
+          <value><![CDATA[Balta]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780392_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780392_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780392_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780392_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780392_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780392_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.255</weight>
+            <length>0.110</length>
+            <height>0.060</height>
+            <width>0.090</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039780392]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2230]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-5843]]></category-id>
+    <category-name><![CDATA[Automobilių 12V el. priedai]]></category-name>
+    <title><![CDATA[Elektrinė šildoma pietų dėžutė IKONKA 1,5 l su maišeliu, 220 V ir automobiliui, juoda]]></title>
+    <title-lv><![CDATA[Elektriskā sildāmā pusdienu kastīte IKONKA 1,5 l ar somu, 220 V un automašīnai, melna]]></title-lv>
+    <title-ee><![CDATA[Elektriline soojendav lõunakarp IKONKA 1,5 l kotiga, 220 V ja autole, must]]></title-ee>
+    <title-en><![CDATA[Electric heated lunch box IKONKA 1.5 l with bag, 220 V and car power, black]]></title-en>
+    <long-description><![CDATA[<p>Elektrinė pietų dėžutė su šildymo pagrindu, skirta anksčiau paruoštam maistui pašildyti namuose arba automobilyje. Dėžutė jungiama prie 220 V buitinio tinklo arba per automobilinį laidą. Veikimą rodo kontrolinė lemputė, o garų išleidimui skirta ventiliacijos angelė.</p><p>Vidinis indas iš nerūdijančio plieno yra išimamas. Dangtis uždaromas 4 spaustukais, jame yra vieta įrankiams, o dėžutė turi rankeną nešimui. Papildomas plastikinis indelis su dangteliu skirtas priedams. Dėžutę galima nešiotis maišelyje, pagamintame iš aliuminio folijos ir 1,5 mm polietileno putų.</p><p>Techniniai duomenys: talpa 1,5 l, galia 60 W, įtampa 220 V, šildymo temperatūra 60 °C, spalva juoda. Dėžutės matmenys 24 x 17 x 10,5 cm, vidinio indo matmenys 21 x 14,3 x 6,5 cm, maitinimo laido ilgis 80 cm, automobilinio laido ilgis 77 cm. Savaiminio išsijungimo nėra. Dangtį, nerūdijančio plieno indą ir plastikinį indelį galima plauti indaplovėje (tik viršutiniame krepšyje), šildymo pagrindą valyti drėgna šluoste, nemerkiant į vandenį.</p><p>Komplekte: pietų dėžutė su šildymo pagrindu, dangtis, išimamas indas, plastikinis indelis su dangteliu, šaukštas, šakutė, buitinis maitinimo laidas, automobilinis laidas, maišelis, instrukcija.</p><p>Prieš naudodami susipažinkite su naudojimo instrukcija. Negalima panardinti į vandenį. Veikimo metu prietaisas gali įkaisti – yra nudegimo pavojus. Neprijunkite vienu metu prie elektros tinklo ir automobilio maitinimo šaltinio. Laikykite vaikams nepasiekiamoje vietoje. Po naudojimo atjunkite nuo maitinimo šaltinio. Nenaudokite pažeisto prietaiso ar laido.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Elektriskā pusdienu kastīte ar sildīšanas pamatni, paredzēta iepriekš pagatavota ēdiena uzsildīšanai mājās vai automašīnā. Kastīti pieslēdz 220 V mājas elektrotīklam vai ar automašīnas vadu. Darbību rāda kontrollampiņa, tvaika izvadīšanai paredzēta ventilācijas atvere.</p><p>Iekšējais nerūsējošā tērauda trauks ir izņemams. Vāku aiztaisa ar 4 aizsprādzēm, tajā ir vieta galda piederumiem, kastītei ir rokturis pārnēsāšanai. Papildu plastmasas trauks ar vāciņu paredzēts piedevām. Kastīti var nēsāt somā, kas izgatavota no alumīnija folijas un 1,5 mm polietilēna putām.</p><p>Tehniskie dati: tilpums 1,5 l, jauda 60 W, spriegums 220 V, sildīšanas temperatūra 60 °C, krāsa melna. Kastītes izmēri 24 x 17 x 10,5 cm, iekšējā trauka izmēri 21 x 14,3 x 6,5 cm, tīkla vada garums 80 cm, automašīnas vada garums 77 cm. Automātiskas izslēgšanās nav. Vāku, nerūsējošā tērauda trauku un plastmasas trauku ar vāciņu var mazgāt trauku mazgājamā mašīnā (tikai augšējā grozā), sildīšanas pamatni tīra ar mitru lupatiņu, neiegremdējot ūdenī.</p><p>Komplektācija: pusdienu kastīte ar sildīšanas pamatni, vāks, izņemams trauks, plastmasas trauks ar vāciņu, karote, dakšiņa, tīkla vads, automašīnas vads, soma, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Nedrīkst iegremdēt ūdenī. Darbības laikā ierīce var sakarst – pastāv apdegumu risks. Nepieslēdziet vienlaikus elektrotīklam un automašīnas strāvas avotam. Glabājiet bērniem nepieejamā vietā. Pēc lietošanas atvienojiet no strāvas avota. Nelietojiet bojātu ierīci vai vadu.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Elektriline lõunakarp soojenduspõhjaga, mõeldud eelnevalt valmistatud toidu soojendamiseks kodus või autos. Karbi saab ühendada 220 V kodupistikusse või auto toitejuhtmega. Töö kohta annab märku märgutuli, auru väljumiseks on õhuava.</p><p>Sisemine roostevabast terasest anum on eemaldatav. Kaas suletakse 4 klambriga, selles on koht söögiriistadele ning karbil on kandekäepide. Lisaks on kaanega plastanum lisandite jaoks. Karpi saab kanda kotis, mis on valmistatud alumiiniumfooliumist ja 1,5 mm polüetüleenvahust.</p><p>Tehnilised andmed: maht 1,5 l, võimsus 60 W, pinge 220 V, soojendustemperatuur 60 °C, värv must. Karbi mõõdud 24 x 17 x 10,5 cm, sisemise anuma mõõdud 21 x 14,3 x 6,5 cm, toitejuhtme pikkus 80 cm, autojuhtme pikkus 77 cm. Automaatset väljalülitust ei ole. Kaant, roostevabast terasest anumat ja kaanega plastanumat võib pesta nõudepesumasinas (ainult ülemisel riiulil), soojenduspõhja puhastatakse niiske lapiga, vette kastmata.</p><p>Komplektis: lõunakarp soojenduspõhjaga, kaas, eemaldatav anum, kaanega plastanum, lusikas, kahvel, kodune toitejuhe, autojuhe, kott, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Ärge kastke vette. Töö ajal võib seade kuumeneda – esineb põletusoht. Ärge ühendage seadet korraga elektrivõrku ja auto toiteallikaga. Hoidke lastele kättesaamatus kohas. Pärast kasutamist ühendage toiteallikast lahti. Ärge kasutage kahjustatud seadet ega juhet.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Electric lunch box with a heating base, designed for warming up food that has already been prepared, at home or in the car. It connects to a 220 V household outlet or to a car power source with the included cable. An indicator light shows that it is working, and a vent releases steam.</p><p>The inner stainless steel container is removable. The lid closes with 4 clips and has a cutlery compartment, and there is a carrying handle. An extra plastic container with a lid is for side dishes. A carry bag made of aluminium foil and 1.5 mm polyethylene foam is included.</p><p>Specifications: capacity 1.5 l, power 60 W, voltage 220 V, heating temperature 60 °C, colour black. Dimensions 24 x 17 x 10.5 cm, inner container 21 x 14.3 x 6.5 cm, cables 80 cm (mains) and 77 cm (car). No automatic shut-off. The lid and both containers are dishwasher safe (top rack only); clean the heating base with a damp cloth, do not immerse it.</p><p>In the box: lunch box with heating base, lid, removable container, plastic container with lid, spoon, fork, mains cable, car cable, bag, manual.</p><p>Read the instructions before use. Do not immerse in water. The device may become hot during operation – risk of burns. Do not connect to the mains and the car power source at the same time. Keep out of reach of children. Disconnect from the power source after use. Do not use a damaged device or cable.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Aksesuarai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Maitinimo įtampa]]></id>
+        <values>
+          <value><![CDATA[12]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780385_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780385_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780385_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780385_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780385_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039780385_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>1.025</weight>
+            <length>0.250</length>
+            <height>0.120</height>
+            <width>0.190</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039780385]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2231]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-2627]]></category-id>
+    <category-name><![CDATA[Žaislai berniukams]]></category-name>
+    <title><![CDATA[Mašinėlių rinkinys IKONKA 25 vnt. su atitraukiamu varikliu ir žaidimų kilimėliu, dėžutėje]]></title>
+    <title-lv><![CDATA[Rotaļu mašīnu komplekts IKONKA 25 gab. ar atvilkšanas mehānismu un spēļu paklājiņu, kastē]]></title-lv>
+    <title-ee><![CDATA[Mänguautode komplekt IKONKA 25 tk tagasitõmbemehhanismi ja mängumatiga, karbis]]></title-ee>
+    <title-en><![CDATA[Toy car set IKONKA 25 pcs with pull-back drive and play mat, in a storage box]]></title-en>
+    <long-description><![CDATA[<p>Rinkinys iš 25 mašinėlių su atitraukiamu (pull-back) mechanizmu: mašinėlę reikia patraukti atgal ir paleisti. Kartu yra vienpusis žaidimų kilimėlis su miesto gatvėmis, sankryžomis ir pastatais bei kelio ženklai ir kiti kelio elementai.</p><p>Mašinėlės pagamintos iš plastiko, ratukai iš TPR medžiagos, kilimėlis iš plėvelės. Mašinėlės įvairiaspalvės.</p><p>Techniniai duomenys: mašinėlių skaičius 25, kilimėlio matmenys 59 x 58 cm, vienos mašinėlės matmenys 6,5 x 3 x 1,5 cm, didžiausio ženklo matmenys 4,7 x 8,5 x 2 cm, mažiausio ženklo 2,5 x 3 x 2,5 cm. Rinkinio svoris 0,4 kg. Rekomenduojamas amžius nuo 3 metų.</p><p>Komplekte: 25 mašinėlės, vienpusis žaidimų kilimėlis, 9 kelio ženklai, instrukcija. Rinkinys supakuotas į plastikinę dėžutę.</p><p>Prieš naudodami, susipažinkite su naudojimo instrukcija. Žaislas netinka vaikams iki 3 metų. Gali būti smulkių dalių – yra pavojus jas praryti ar užspringti. Prieš duodami žaislą vaikui, pašalinkite visas pakuotės dalis. Nenaudokite žaislo, jei kuri nors jo dalis yra pažeista.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Komplekts no 25 rotaļu mašīnām ar atvilkšanas (pull-back) mehānismu: mašīnīte jāatvelk atpakaļ un jāatlaiž. Komplektā ir vienpusējs spēļu paklājiņš ar pilsētas ielām, krustojumiem un ēkām, kā arī ceļa zīmes un citi ceļa elementi.</p><p>Mašīnītes izgatavotas no plastmasas, riteņi no TPR materiāla, paklājiņš no plēves. Mašīnītes ir dažādās krāsās.</p><p>Tehniskie dati: mašīnīšu skaits 25, paklājiņa izmēri 59 x 58 cm, vienas mašīnītes izmēri 6,5 x 3 x 1,5 cm, lielākās zīmes izmēri 4,7 x 8,5 x 2 cm, mazākās zīmes 2,5 x 3 x 2,5 cm. Komplekta svars 0,4 kg. Ieteicamais vecums no 3 gadiem.</p><p>Komplektācija: 25 mašīnītes, vienpusējs spēļu paklājiņš, 9 ceļa zīmes, instrukcija. Komplekts iepakots plastmasas kastē.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Rotaļlieta nav piemērota bērniem līdz 3 gadu vecumam. Var būt sīkas detaļas – pastāv norīšanas vai nosmakšanas risks. Pirms rotaļlietas došanas bērnam noņemiet visas iepakojuma daļas. Nelietojiet rotaļlietu, ja kāda tās daļa ir bojāta.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>25 mänguautoga komplekt tagasitõmbemehhanismiga: auto tuleb tagasi tõmmata ja lahti lasta. Komplektis on ühepoolne mängumatt linnatänavate, ristmike ja hoonetega ning liiklusmärgid ja muud liikluselemendid.</p><p>Autod on valmistatud plastist, rattad TPR-materjalist, matt kilest. Autod on eri värvi.</p><p>Tehnilised andmed: autode arv 25, matt 59 x 58 cm, ühe auto mõõdud 6,5 x 3 x 1,5 cm, suurima märgi mõõdud 4,7 x 8,5 x 2 cm, väikseima märgi mõõdud 2,5 x 3 x 2,5 cm. Komplekti kaal 0,4 kg. Soovitatav vanus alates 3 aastast.</p><p>Komplektis: 25 autot, ühepoolne mängumatt, 9 liiklusmärki, kasutusjuhend. Komplekt on pakitud plastkarpi.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Mänguasi ei sobi alla 3-aastastele lastele. Võib sisaldada väikeseid osi – esineb allaneelamise või lämbumise oht. Enne mänguasja lapsele andmist eemaldage kõik pakendiosad. Ärge kasutage mänguasja, kui mõni selle osa on kahjustatud.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Set of 25 toy cars with a pull-back mechanism: pull the car back and release it. The set also includes a one-sided play mat with city streets, crossings and buildings, as well as road signs and other road elements.</p><p>The cars are made of plastic with TPR wheels, and the mat is made of foil. The cars come in various colours.</p><p>Specifications: 25 cars, mat size 59 x 58 cm, car size 6.5 x 3 x 1.5 cm, largest sign 4.7 x 8.5 x 2 cm, smallest sign 2.5 x 3 x 2.5 cm. Set weight 0.4 kg. Recommended age from 3 years.</p><p>In the box: 25 cars, one-sided play mat, 9 road signs, instruction manual. Packed in a plastic box.</p><p>Read the instructions before use. Toy not suitable for children under 3 years. May contain small parts – choking and swallowing hazard. Remove all packaging before giving the toy to a child. Do not use the toy if any part is damaged.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Mašinėlės]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Reikalingi elementai]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Rekomend. amžius nuo]]></id>
+        <values>
+          <value><![CDATA[3]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų skaičius]]></id>
+        <values>
+          <value><![CDATA[25]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų tipas]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Išmanus įrenginys]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778900_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778900_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778900_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778900_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778900_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778900_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.500</weight>
+            <length>0.220</length>
+            <height>0.110</height>
+            <width>0.130</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039778900]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2266]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-17220]]></category-id>
+    <category-name><![CDATA[Piešimo, tapybos, lipdymo reikmenys]]></category-name>
+    <title><![CDATA[Akriliniai žymekliai IKONKA audiniams, akmenims ir stiklui, vandeniniai, 72 vnt.]]></title>
+    <title-lv><![CDATA[Akrila marķieri IKONKA audumam, akmeņiem un stiklam, ūdens bāzes, 72 gab.]]></title-lv>
+    <title-ee><![CDATA[Akrüülmarkerid IKONKA kangale, kividele ja klaasile, veepõhised, 72 tk]]></title-ee>
+    <title-en><![CDATA[Acrylic markers IKONKA for fabric, stones and glass, water-based, 72 pcs]]></title-en>
+    <long-description><![CDATA[<p>Akrilinių žymeklių rinkinys iš 72 vnt. (įskaitant baltą ir juodą). Žymekliai su teptuko tipo galiuku, dažai akriliniai, vandens pagrindo, dengiantys ir patvarūs, nurodyta kaip netoksiški.</p><p>Skirti piešti ir dekoruoti akmenis, audinį, stiklą, keramiką, medį ir drobę.</p><p>Techniniai duomenys: galiuko tipas teptukinis, vieno žymeklio rašalo kiekis 2,5 g, žymeklio ilgis su galiuku 13,7 cm, skersmuo apie 1 cm, galiuko matmenys 0,12 x 0,4 cm, linijos storis 0,1–0,7 cm (priklauso nuo žymeklio pasukimo kampo). Žymeklių svoris 1,01 kg.</p><p>Komplekte: 72 žymekliai (įskaitant baltą ir juodą), nešiojama kartoninė pakuotė, spalvų pavyzdžių kortelė, instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Šis produktas nėra žaislas. Nenaudokite odai, kūnui ar lūpoms dažyti. Negerkite. Jei rašalas pateks į akis, nedelsiant gausiai praplaukite jas švariu vandeniu. Naudokite gerai vėdinamoje patalpoje. Po naudojimo kruopščiai užsukite žymeklį. Laikykite sausoje ir vėsioje vietoje, toliau nuo tiesioginių saulės spindulių.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Akrila marķieru komplekts no 72 gab. (ieskaitot baltu un melnu). Marķieriem ir otas tipa uzgalis, krāsa akrila, ūdens bāzes, nosedzoša un izturīga, norādīts kā netoksiska.</p><p>Paredzēti zīmēšanai un dekorēšanai uz akmeņiem, auduma, stikla, keramikas, koka un audekla.</p><p>Tehniskie dati: uzgaļa tips otas tipa, tintes daudzums vienā marķierī 2,5 g, marķiera garums ar uzgali 13,7 cm, diametrs aptuveni 1 cm, uzgaļa izmēri 0,12 x 0,4 cm, līnijas platums 0,1–0,7 cm (atkarībā no marķiera slīpuma leņķa). Marķieru svars 1,01 kg.</p><p>Komplektācija: 72 marķieri (ieskaitot baltu un melnu), pārnēsājama kartona kārba, krāsu paraugu kartīte, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Šis izstrādājums nav rotaļlieta. Nelietojiet ādas, ķermeņa vai lūpu krāsošanai. Nedzeriet. Ja tinte nokļūst acīs, nekavējoties izskalojiet tās ar lielu daudzumu tīra ūdens. Lietojiet labi vēdināmā telpā. Pēc lietošanas rūpīgi aizveriet marķiera vāciņu. Uzglabājiet sausā un vēsā vietā, tālāk no tiešiem saules stariem.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Akrüülmarkerite komplekt, 72 tk (sh valge ja must). Markeritel on pintslitüüpi ots, värv on akrüül, veepõhine, katvate ja vastupidav, märgitud mittetoksilisena.</p><p>Mõeldud joonistamiseks ja kaunistamiseks kividele, kangale, klaasile, keraamikale, puidule ja lõuendile.</p><p>Tehnilised andmed: otsa tüüp pintslitüüpi, tinti ühes markeris 2,5 g, markeri pikkus otsaga 13,7 cm, läbimõõt umbes 1 cm, otsa mõõdud 0,12 x 0,4 cm, joone laius 0,1–0,7 cm (sõltub markeri kaldenurgast). Markerite kaal 1,01 kg.</p><p>Komplektis: 72 markerit (sh valge ja must), kaasaskantav pappkarp, värvinäidiste kaart, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. See toode ei ole mänguasi. Ärge kasutage naha, keha ega huulte värvimiseks. Mitte juua. Kui tint satub silma, loputage silmi kohe rohke puhta veega. Kasutage hästi ventileeritud ruumis. Sulgege marker pärast kasutamist hoolikalt. Hoidke kuivas ja jahedas kohas, eemal otsesest päikesevalgusest.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Set of 72 acrylic markers (including white and black). The markers have a brush-type tip and contain water-based, opaque, durable acrylic paint, described as non-toxic.</p><p>Intended for painting and decorating stones, fabric, glass, ceramics, wood and canvas.</p><p>Specifications: tip type brush, ink quantity per marker 2.5 g, marker length with tip 13.7 cm, diameter approx. 1 cm, tip size 0.12 x 0.4 cm, line width 0.1–0.7 cm (depending on the angle of the marker). Weight of the markers 1.01 kg.</p><p>In the box: 72 markers (including white and black), portable cardboard case, colour chart card, instruction manual.</p><p>Read the instructions before use. This product is not a toy. Do not use to paint skin, body or lips. Do not drink. If ink gets into the eyes, rinse immediately with plenty of clean water. Use in a well-ventilated room. Close the marker tightly after use. Store in a dry, cool place away from direct sunlight.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Žymekliai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Įrankių tipas]]></id>
+        <values>
+          <value><![CDATA[Žymekliai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Dažų tipas]]></id>
+        <values>
+          <value><![CDATA[Akriliniai dažai]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778887_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778887_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778887_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778887_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778887_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778887_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>1.083</weight>
+            <length>0.164</length>
+            <height>0.098</height>
+            <width>0.164</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039778887]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2268_2]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-17220]]></category-id>
+    <category-name><![CDATA[Piešimo, tapybos, lipdymo reikmenys]]></category-name>
+    <title><![CDATA[Akriliniai žymekliai IKONKA audiniams, akmenims ir stiklui, vandeniniai, 168 vnt.]]></title>
+    <title-lv><![CDATA[Akrila marķieri IKONKA audumam, akmeņiem un stiklam, ūdens bāzes, 168 gab.]]></title-lv>
+    <title-ee><![CDATA[Akrüülmarkerid IKONKA kangale, kividele ja klaasile, veepõhised, 168 tk]]></title-ee>
+    <title-en><![CDATA[Acrylic markers IKONKA for fabric, stones and glass, water-based, 168 pcs]]></title-en>
+    <long-description><![CDATA[<p>Akrilinių žymeklių rinkinys iš 168 vnt. (įskaitant baltą ir juodą). Žymekliai su teptuko tipo galiuku, dažai akriliniai, vandens pagrindo, dengiantys ir patvarūs, nurodyta kaip netoksiški.</p><p>Skirti piešti ir dekoruoti akmenis, audinį, stiklą, keramiką, medį ir drobę.</p><p>Techniniai duomenys: galiuko tipas teptukinis, aštrus, lankstus, vieno žymeklio rašalo kiekis 2,5 g, žymeklio ilgis su galiuku 13,7 cm, skersmuo apie 1 cm, galiuko matmenys 0,12 x 0,4 cm, linijos storis 0,1–0,7 cm (priklauso nuo žymeklio pasukimo kampo). Žymeklių svoris 2,58 kg.</p><p>Komplekte: 168 žymekliai (įskaitant baltą ir juodą), nešiojama kartoninė pakuotė, instrukcija. Galiuko storis 0,1–0,4 cm, aštrus, lankstus.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Šis produktas nėra žaislas. Nenaudokite odai, kūnui ar lūpoms dažyti. Negerkite. Jei rašalas pateks į akis, nedelsiant gausiai praplaukite jas švariu vandeniu. Naudokite gerai vėdinamoje patalpoje. Po naudojimo kruopščiai užsukite žymeklį. Laikykite sausoje ir vėsioje vietoje, apsaugotoje nuo tiesioginių saulės spindulių.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Akrila marķieru komplekts no 168 gab. (ieskaitot baltu un melnu). Marķieriem ir otas tipa uzgalis, krāsa akrila, ūdens bāzes, nosedzoša un izturīga, norādīts kā netoksiska.</p><p>Paredzēti zīmēšanai un dekorēšanai uz akmeņiem, auduma, stikla, keramikas, koka un audekla.</p><p>Tehniskie dati: uzgaļa tips otas tipa, ass, elastīgs, tintes daudzums vienā marķierī 2,5 g, marķiera garums ar uzgali 13,7 cm, diametrs aptuveni 1 cm, uzgaļa izmēri 0,12 x 0,4 cm, līnijas platums 0,1–0,7 cm (atkarībā no marķiera slīpuma leņķa). Marķieru svars 2,58 kg.</p><p>Komplektācija: 168 marķieri (ieskaitot baltu un melnu), pārnēsājama kartona kārba, instrukcija. Uzgaļa platums 0,1–0,4 cm, ass, elastīgs.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Šis izstrādājums nav rotaļlieta. Nelietojiet ādas, ķermeņa vai lūpu krāsošanai. Nedzeriet. Ja tinte nokļūst acīs, nekavējoties izskalojiet tās ar lielu daudzumu tīra ūdens. Lietojiet labi vēdināmā telpā. Pēc lietošanas rūpīgi aizveriet marķiera vāciņu. Uzglabājiet sausā un vēsā vietā, tālāk no tiešiem saules stariem.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Akrüülmarkerite komplekt, 168 tk (sh valge ja must). Markeritel on pintslitüüpi ots, värv on akrüül, veepõhine, katvate ja vastupidav, märgitud mittetoksilisena.</p><p>Mõeldud joonistamiseks ja kaunistamiseks kividele, kangale, klaasile, keraamikale, puidule ja lõuendile.</p><p>Tehnilised andmed: otsa tüüp pintslitüüpi, terav, painduv, tinti ühes markeris 2,5 g, markeri pikkus otsaga 13,7 cm, läbimõõt umbes 1 cm, otsa mõõdud 0,12 x 0,4 cm, joone laius 0,1–0,7 cm (sõltub markeri kaldenurgast). Markerite kaal 2,58 kg.</p><p>Komplektis: 168 markerit (sh valge ja must), kaasaskantav pappkarp, kasutusjuhend. Otsa laius 0,1–0,4 cm, terav, painduv.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. See toode ei ole mänguasi. Ärge kasutage naha, keha ega huulte värvimiseks. Mitte juua. Kui tint satub silma, loputage silmi kohe rohke puhta veega. Kasutage hästi ventileeritud ruumis. Sulgege marker pärast kasutamist hoolikalt. Hoidke kuivas ja jahedas kohas, eemal otsesest päikesevalgusest.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Set of 168 acrylic markers (including white and black). The markers have a brush-type tip and contain water-based, opaque, durable acrylic paint, described as non-toxic.</p><p>Intended for painting and decorating stones, fabric, glass, ceramics, wood and canvas.</p><p>Specifications: tip type brush, pointed, flexible, ink quantity per marker 2.5 g, marker length with tip 13.7 cm, diameter approx. 1 cm, tip size 0.12 x 0.4 cm, line width 0.1–0.7 cm (depending on the angle of the marker). Weight of the markers 2.58 kg.</p><p>In the box: 168 markers (including white and black), portable cardboard case, instruction manual. Tip width 0.1–0.4 cm, pointed and flexible.</p><p>Read the instructions before use. This product is not a toy. Do not use to paint skin, body or lips. Do not drink. If ink gets into the eyes, rinse immediately with plenty of clean water. Use in a well-ventilated room. Close the marker tightly after use. Store in a dry, cool place away from direct sunlight.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Žymekliai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Įrankių tipas]]></id>
+        <values>
+          <value><![CDATA[Žymekliai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Dažų tipas]]></id>
+        <values>
+          <value><![CDATA[Akriliniai dažai]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778870_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778870_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778870_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778870_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778870_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778870_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>3.033</weight>
+            <length>0.330</length>
+            <height>0.210</height>
+            <width>0.250</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039778870]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2268_1]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-17220]]></category-id>
+    <category-name><![CDATA[Piešimo, tapybos, lipdymo reikmenys]]></category-name>
+    <title><![CDATA[Akriliniai žymekliai IKONKA audiniams, akmenims ir stiklui, vandeniniai, 240 vnt.]]></title>
+    <title-lv><![CDATA[Akrila marķieri IKONKA audumam, akmeņiem un stiklam, ūdens bāzes, 240 gab.]]></title-lv>
+    <title-ee><![CDATA[Akrüülmarkerid IKONKA kangale, kividele ja klaasile, veepõhised, 240 tk]]></title-ee>
+    <title-en><![CDATA[Acrylic markers IKONKA for fabric, stones and glass, water-based, 240 pcs]]></title-en>
+    <long-description><![CDATA[<p>Akrilinių žymeklių rinkinys iš 240 vnt. (įskaitant baltą ir juodą). Žymekliai su teptuko tipo galiuku, dažai akriliniai, vandens pagrindo, dengiantys ir patvarūs, nurodyta kaip netoksiški.</p><p>Skirti piešti ir dekoruoti akmenis, audinį, stiklą, keramiką, medį ir drobę.</p><p>Techniniai duomenys: galiuko tipas teptukinis, vieno žymeklio rašalo kiekis 2,5 g, žymeklio ilgis su galiuku 13,7 cm, skersmuo apie 1 cm, galiuko matmenys 0,12 x 0,4 cm, linijos storis 0,1–0,7 cm (priklauso nuo žymeklio pasukimo kampo). Žymeklių svoris 3,69 kg.</p><p>Komplekte: 240 žymeklių (įskaitant baltą ir juodą), spalvų nustatymo kortelė, spalvų pavyzdžių kortelė, 6 keičiami balti galiukai, nešiojama kartoninė pakuotė, instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Šis produktas nėra žaislas. Nenaudokite odai, kūnui ar lūpoms dažyti. Negerkite. Jei rašalas pateks į akis, nedelsiant gausiai praplaukite jas švariu vandeniu. Naudokite gerai vėdinamoje patalpoje. Po naudojimo kruopščiai užsukite žymeklį. Laikykite sausoje ir vėsioje vietoje, toliau nuo tiesioginių saulės spindulių.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Akrila marķieru komplekts no 240 gab. (ieskaitot baltu un melnu). Marķieriem ir otas tipa uzgalis, krāsa akrila, ūdens bāzes, nosedzoša un izturīga, norādīts kā netoksiska.</p><p>Paredzēti zīmēšanai un dekorēšanai uz akmeņiem, auduma, stikla, keramikas, koka un audekla.</p><p>Tehniskie dati: uzgaļa tips otas tipa, tintes daudzums vienā marķierī 2,5 g, marķiera garums ar uzgali 13,7 cm, diametrs aptuveni 1 cm, uzgaļa izmēri 0,12 x 0,4 cm, līnijas platums 0,1–0,7 cm (atkarībā no marķiera slīpuma leņķa). Marķieru svars 3,69 kg.</p><p>Komplektācija: 240 marķieri (ieskaitot baltu un melnu), krāsu noteikšanas kartīte, krāsu paraugu kartīte, 6 maināmi balti uzgaļi, pārnēsājama kartona kārba, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Šis izstrādājums nav rotaļlieta. Nelietojiet ādas, ķermeņa vai lūpu krāsošanai. Nedzeriet. Ja tinte nokļūst acīs, nekavējoties izskalojiet tās ar lielu daudzumu tīra ūdens. Lietojiet labi vēdināmā telpā. Pēc lietošanas rūpīgi aizveriet marķiera vāciņu. Uzglabājiet sausā un vēsā vietā, tālāk no tiešiem saules stariem.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Akrüülmarkerite komplekt, 240 tk (sh valge ja must). Markeritel on pintslitüüpi ots, värv on akrüül, veepõhine, katvate ja vastupidav, märgitud mittetoksilisena.</p><p>Mõeldud joonistamiseks ja kaunistamiseks kividele, kangale, klaasile, keraamikale, puidule ja lõuendile.</p><p>Tehnilised andmed: otsa tüüp pintslitüüpi, tinti ühes markeris 2,5 g, markeri pikkus otsaga 13,7 cm, läbimõõt umbes 1 cm, otsa mõõdud 0,12 x 0,4 cm, joone laius 0,1–0,7 cm (sõltub markeri kaldenurgast). Markerite kaal 3,69 kg.</p><p>Komplektis: 240 markerit (sh valge ja must), värvide määramise kaart, värvinäidiste kaart, 6 vahetatavat valget otsa, kaasaskantav pappkarp, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. See toode ei ole mänguasi. Ärge kasutage naha, keha ega huulte värvimiseks. Mitte juua. Kui tint satub silma, loputage silmi kohe rohke puhta veega. Kasutage hästi ventileeritud ruumis. Sulgege marker pärast kasutamist hoolikalt. Hoidke kuivas ja jahedas kohas, eemal otsesest päikesevalgusest.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Set of 240 acrylic markers (including white and black). The markers have a brush-type tip and contain water-based, opaque, durable acrylic paint, described as non-toxic.</p><p>Intended for painting and decorating stones, fabric, glass, ceramics, wood and canvas.</p><p>Specifications: tip type brush, ink quantity per marker 2.5 g, marker length with tip 13.7 cm, diameter approx. 1 cm, tip size 0.12 x 0.4 cm, line width 0.1–0.7 cm (depending on the angle of the marker). Weight of the markers 3.69 kg.</p><p>In the box: 240 markers (including white and black), colour identification card, colour sample card, 6 replaceable white tips, portable cardboard case, instruction manual.</p><p>Read the instructions before use. This product is not a toy. Do not use to paint skin, body or lips. Do not drink. If ink gets into the eyes, rinse immediately with plenty of clean water. Use in a well-ventilated room. Close the marker tightly after use. Store in a dry, cool place away from direct sunlight.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Žymekliai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Įrankių tipas]]></id>
+        <values>
+          <value><![CDATA[Žymekliai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Dažų tipas]]></id>
+        <values>
+          <value><![CDATA[Akriliniai dažai]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745827_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745827_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745827_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745827_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745827_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745827_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>4.300</weight>
+            <length>0.260</length>
+            <height>0.156</height>
+            <width>0.260</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039745827]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2268]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-15717]]></category-id>
+    <category-name><![CDATA[Baseinai]]></category-name>
+    <title><![CDATA[Pripučiama sudedama ledo vonia LUARO su dangčiais ir sėdyne, 350 l, juoda]]></title>
+    <title-lv><![CDATA[Piepūšama salokāma ledus vanna LUARO ar vākiem un sēdekli, 350 l, melna]]></title-lv>
+    <title-ee><![CDATA[Täispuhutav kokkupandav jäävann LUARO kaante ja istmega, 350 l, must]]></title-ee>
+    <title-en><![CDATA[Inflatable foldable ice bath tub LUARO with lids and seat, 350 l, black]]></title-en>
+    <long-description><![CDATA[<p>Nešiojama sudedama ledo vonia (statinė) šaltam vandeniui, 350 l talpos. Vonia turi pripučiamą žiedą, karkasą su atraminiais vamzdeliais, sėdynę ir du dangčius. Ją galima statyti sode, terasoje ar namų treniruočių erdvėje.</p><p>Korpusas ir oro žiedas pagaminti iš PVC, vidinė sienelių danga yra 4 mm polietileno putų (pearl cotton). Dugnas vienasluoksnis. Vonia turi du nuotėkius: apatinį su kamščiu ir šoninį su žarna ir vožtuvu (abiejų skersmuo 3 cm, šoninis 8 cm virš pagrindo). Vidinis ir išorinis dangtis tvirtinami guma.</p><p>Techniniai duomenys: spalva juoda, talpa iki 350 l, matmenys apie 85 x 74 cm, svoris su pakuote 3,7 kg. Pripučiama rankiniu siurbliu, elektros nereikia.</p><p>Komplekte: vonia, sėdynė (pagalvėlė), 2 permatomi lopai remontui, rankinis siurblys, 6 atraminiai vamzdeliai, nuotėkio žarna, vožtuvas, 2 vožtuvo tarpikliai (vienas atsarginis), vidinis dangtis, išorinis dangtis, instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Produktas skirtas suaugusiems. Nenaudokite savarankiškai. Šaltas vanduo gali sukelti terminį šoką, hipotermiją ir sąmonės netekimą. Nenaudokite po alkoholio vartojimo. Pastatykite ant stabilaus, lygaus paviršiaus. Neviršykite 350 l. Prieš naudojimą patikrinkite sandarumą ir stabilumą. Nenaudokite pažeisto produkto. Laikykite vaikams nepasiekiamoje vietoje.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Pārnēsājama salokāma ledus vanna (muca) aukstajam ūdenim, tilpums 350 l. Vannai ir piepūšams gredzens, karkass ar atbalsta caurulēm, sēdeklis un divi vāki. To var novietot dārzā, terasē vai mājas treniņu zonā.</p><p>Korpuss un gaisa gredzens izgatavoti no PVC, sienu iekšējais pārklājums ir 4 mm polietilēna putas (pearl cotton). Dibens vienslāņa. Vannai ir divas noteces: apakšējā ar aizbāzni un sānu ar šļūteni un vārstu (abu diametrs 3 cm, sānu atrodas 8 cm virs pamatnes). Iekšējais un ārējais vāks nostiprināms ar gumiju.</p><p>Tehniskie dati: krāsa melna, tilpums līdz 350 l, izmēri aptuveni 85 x 74 cm, svars ar iepakojumu 3,7 kg. Piepūšama ar rokas pumpi, elektrība nav nepieciešama.</p><p>Komplektācija: vanna, sēdeklis (spilvens), 2 caurspīdīgi remonta ielāpi, rokas pumpis, 6 atbalsta caurules, noteces šļūtene, vārsts, 2 vārsta blīves (viena rezerves), iekšējais vāks, ārējais vāks, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Izstrādājums paredzēts pieaugušajiem. Nelietojiet vienatnē. Auksts ūdens var izraisīt termisku šoku, hipotermiju un samaņas zudumu. Nelietojiet alkohola reibumā. Novietojiet uz stabilas, līdzenas virsmas. Nepārsniedziet 350 l. Pirms lietošanas pārbaudiet hermētiskumu un stabilitāti. Nelietojiet bojātu izstrādājumu. Glabājiet bērniem nepieejamā vietā.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Kaasaskantav kokkupandav jäävann (tünn) külma vee jaoks, maht 350 l. Vannil on täispuhutav rõngas, raam tugitorudega, iste ja kaks kaant. Seda saab seada aias, terrassil või kodusel treeningalal.</p><p>Korpus ja õhurõngas on valmistatud PVC-st, seinte sisekate on 4 mm polüetüleenvaht (pearl cotton). Põhi on ühekihiline. Vannil on kaks tühjendust: alumine korgiga ja külgmine voolikuga ja ventiiliga (mõlema läbimõõt 3 cm, külgmine 8 cm aluspinnast kõrgemal). Sise- ja väliskaas kinnitatakse kummiga.</p><p>Tehnilised andmed: värv must, maht kuni 350 l, mõõdud umbes 85 x 74 cm, kaal pakendiga 3,7 kg. Täispuhutakse käsipumbaga, elektrit pole vaja.</p><p>Komplektis: vann, iste (padi), 2 läbipaistvat parandustükki, käsipump, 6 tugitoru, tühjendusvoolik, ventiil, 2 ventiilitihendit (üks varu), sisekaas, väliskaas, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Toode on mõeldud täiskasvanutele. Ärge kasutage üksi. Külm vesi võib põhjustada termilist šokki, hüpotermiat ja teadvusekaotust. Ärge kasutage alkoholijoobes. Asetage stabiilsele ja tasasele pinnale. Ärge ületage 350 l. Kontrollige enne kasutamist tihedust ja stabiilsust. Ärge kasutage kahjustatud toodet. Hoidke lastele kättesaamatus kohas.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Portable foldable ice bath tub (barrel) for cold water, capacity 350 l. The tub has an inflatable ring, a frame with support tubes, a seat and two lids. It can be set up in a garden, on a terrace or in a home training area.</p><p>The body and the air ring are made of PVC, and the inner wall lining is 4 mm polyethylene foam (pearl cotton). The bottom is a single layer of material. The tub has two drains: a bottom one with a plug and a side one with a hose and valve (both 3 cm in diameter, the side drain 8 cm above the ground). The inner and outer lids are secured with elastic.</p><p>Specifications: colour black, capacity up to 350 l, dimensions approx. 85 x 74 cm, weight with packaging 3,7 kg. Inflated with the hand pump, no electricity needed.</p><p>In the box: tub, seat cushion, 2 transparent repair patches, hand pump, 6 support tubes, drain hose, valve, 2 valve gaskets (1 spare), inner lid, outer lid, instruction manual.</p><p>Read the instructions before use. Intended for adults. Do not use alone. Cold water can cause thermal shock, hypothermia and loss of consciousness. Do not use after consuming alcohol. Place on a stable, level surface. Do not exceed 350 l. Check tightness and stability before use. Do not use a damaged product. Keep out of reach of children.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[LUARO]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Ledo vonios]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Talpa]]></id>
+        <values>
+          <value><![CDATA[350]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Komplekte yra vandens filtras]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745810_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745810_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745810_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745810_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745810_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745810_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>3.775</weight>
+            <length>0.660</length>
+            <height>0.130</height>
+            <width>0.260</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039745810]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2269_1]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-15717]]></category-id>
+    <category-name><![CDATA[Baseinai]]></category-name>
+    <title><![CDATA[Pripučiama sudedama ledo vonia LUARO su dangčiais ir sėdyne, 320 l, juoda]]></title>
+    <title-lv><![CDATA[Piepūšama salokāma ledus vanna LUARO ar vākiem un sēdekli, 320 l, melna]]></title-lv>
+    <title-ee><![CDATA[Täispuhutav kokkupandav jäävann LUARO kaante ja istmega, 320 l, must]]></title-ee>
+    <title-en><![CDATA[Inflatable foldable ice bath tub LUARO with lids and seat, 320 l, black]]></title-en>
+    <long-description><![CDATA[<p>Nešiojama sudedama ledo vonia (statinė) šaltam vandeniui, 320 l talpos. Vonia turi pripučiamą žiedą, karkasą su atraminiais vamzdeliais, sėdynę ir du dangčius. Ją galima statyti sode, terasoje ar namų treniruočių erdvėje.</p><p>Korpusas ir oro žiedas pagaminti iš PVC, vidinė sienelių danga yra 4 mm polietileno putų (pearl cotton). Dugnas vienasluoksnis. Vonia turi du nuotėkius: apatinį su kamščiu ir šoninį su žarna ir vožtuvu (abiejų skersmuo 3 cm, šoninis 8 cm virš pagrindo). Vidinis ir išorinis dangtis tvirtinami guma.</p><p>Techniniai duomenys: spalva juoda, talpa iki 320 l, matmenys apie 80 x 73 cm, svoris su pakuote 3,7 kg. Pripučiama rankiniu siurbliu, elektros nereikia.</p><p>Komplekte: vonia, sėdynė (pagalvėlė), 2 permatomi lopai remontui, rankinis siurblys, 6 atraminiai vamzdeliai, nuotėkio žarna, vožtuvas, 2 vožtuvo tarpikliai (vienas atsarginis), vidinis dangtis, išorinis dangtis, instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Produktas skirtas suaugusiems. Nenaudokite savarankiškai. Šaltas vanduo gali sukelti terminį šoką, hipotermiją ir sąmonės netekimą. Nenaudokite išgėrus alkoholio. Pastatykite ant stabilaus, lygaus paviršiaus. Neviršykite 320 l. Prieš naudojimą patikrinkite sandarumą ir stabilumą. Nenaudokite pažeisto produkto. Laikykite vaikams nepasiekiamoje vietoje.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Pārnēsājama salokāma ledus vanna (muca) aukstajam ūdenim, tilpums 320 l. Vannai ir piepūšams gredzens, karkass ar atbalsta caurulēm, sēdeklis un divi vāki. To var novietot dārzā, terasē vai mājas treniņu zonā.</p><p>Korpuss un gaisa gredzens izgatavoti no PVC, sienu iekšējais pārklājums ir 4 mm polietilēna putas (pearl cotton). Dibens vienslāņa. Vannai ir divas noteces: apakšējā ar aizbāzni un sānu ar šļūteni un vārstu (abu diametrs 3 cm, sānu atrodas 8 cm virs pamatnes). Iekšējais un ārējais vāks nostiprināms ar gumiju.</p><p>Tehniskie dati: krāsa melna, tilpums līdz 320 l, izmēri aptuveni 80 x 73 cm, svars ar iepakojumu 3,7 kg. Piepūšama ar rokas pumpi, elektrība nav nepieciešama.</p><p>Komplektācija: vanna, sēdeklis (spilvens), 2 caurspīdīgi remonta ielāpi, rokas pumpis, 6 atbalsta caurules, noteces šļūtene, vārsts, 2 vārsta blīves (viena rezerves), iekšējais vāks, ārējais vāks, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Izstrādājums paredzēts pieaugušajiem. Nelietojiet vienatnē. Auksts ūdens var izraisīt termisku šoku, hipotermiju un samaņas zudumu. Nelietojiet alkohola reibumā. Novietojiet uz stabilas, līdzenas virsmas. Nepārsniedziet 320 l. Pirms lietošanas pārbaudiet hermētiskumu un stabilitāti. Nelietojiet bojātu izstrādājumu. Glabājiet bērniem nepieejamā vietā.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Kaasaskantav kokkupandav jäävann (tünn) külma vee jaoks, maht 320 l. Vannil on täispuhutav rõngas, raam tugitorudega, iste ja kaks kaant. Seda saab seada aias, terrassil või kodusel treeningalal.</p><p>Korpus ja õhurõngas on valmistatud PVC-st, seinte sisekate on 4 mm polüetüleenvaht (pearl cotton). Põhi on ühekihiline. Vannil on kaks tühjendust: alumine korgiga ja külgmine voolikuga ja ventiiliga (mõlema läbimõõt 3 cm, külgmine 8 cm aluspinnast kõrgemal). Sise- ja väliskaas kinnitatakse kummiga.</p><p>Tehnilised andmed: värv must, maht kuni 320 l, mõõdud umbes 80 x 73 cm, kaal pakendiga 3,7 kg. Täispuhutakse käsipumbaga, elektrit pole vaja.</p><p>Komplektis: vann, iste (padi), 2 läbipaistvat parandustükki, käsipump, 6 tugitoru, tühjendusvoolik, ventiil, 2 ventiilitihendit (üks varu), sisekaas, väliskaas, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Toode on mõeldud täiskasvanutele. Ärge kasutage üksi. Külm vesi võib põhjustada termilist šokki, hüpotermiat ja teadvusekaotust. Ärge kasutage alkoholijoobes. Asetage stabiilsele ja tasasele pinnale. Ärge ületage 320 l. Kontrollige enne kasutamist tihedust ja stabiilsust. Ärge kasutage kahjustatud toodet. Hoidke lastele kättesaamatus kohas.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Portable foldable ice bath tub (barrel) for cold water, capacity 320 l. The tub has an inflatable ring, a frame with support tubes, a seat and two lids. It can be set up in a garden, on a terrace or in a home training area.</p><p>The body and the air ring are made of PVC, and the inner wall lining is 4 mm polyethylene foam (pearl cotton). The bottom is a single layer of material. The tub has two drains: a bottom one with a plug and a side one with a hose and valve (both 3 cm in diameter, the side drain 8 cm above the ground). The inner and outer lids are secured with elastic.</p><p>Specifications: colour black, capacity up to 320 l, dimensions approx. 80 x 73 cm, weight with packaging 3,7 kg. Inflated with the hand pump, no electricity needed.</p><p>In the box: tub, seat cushion, 2 transparent repair patches, hand pump, 6 support tubes, drain hose, valve, 2 valve gaskets (1 spare), inner lid, outer lid, instruction manual.</p><p>Read the instructions before use. Intended for adults. Do not use alone. Cold water can cause thermal shock, hypothermia and loss of consciousness. Do not use after consuming alcohol. Place on a stable, level surface. Do not exceed 320 l. Check tightness and stability before use. Do not use a damaged product. Keep out of reach of children.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[LUARO]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Ledo vonios]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Talpa]]></id>
+        <values>
+          <value><![CDATA[320]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Komplekte yra vandens filtras]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745742_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745742_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745742_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745742_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745742_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039745742_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>3.700</weight>
+            <length>0.660</length>
+            <height>0.130</height>
+            <width>0.260</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039745742]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2269]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-3304]]></category-id>
+    <category-name><![CDATA[Priedai šildymo įrangai]]></category-name>
+    <title><![CDATA[Pelenų kibiras IKONKA su semtuvėliu, cinkuotas, juodas su auksinėmis detalėmis, iki 15 kg]]></title>
+    <title-lv><![CDATA[Pelnu spainis IKONKA ar lāpstiņu, cinkots, melns ar zelta detaļām, līdz 15 kg]]></title-lv>
+    <title-ee><![CDATA[Tuhaämber IKONKA kühvliga, tsingitud, must kuldsete detailidega, kuni 15 kg]]></title-ee>
+    <title-en><![CDATA[Ash bucket IKONKA with shovel, galvanised, black with gold details, up to 15 kg]]></title-en>
+    <long-description><![CDATA[<p>Kibiras su semtuvėliu, skirtas visiškai atvėsusiems pelenams, anglims ir malkoms. Kibirą galima naudoti ir kaip anglių ar malkų talpą prie židinio. Komplekte yra pelenų semtuvėlis. Kibiras turi rankeną ir šoninius laikiklius.</p><p>Kibiras pagamintas iš cinkuotos geležies su miltelinio dažymo danga, rankena iš nerūdijančio plieno su galvanine danga. Spalva juoda su auksinėmis detalėmis. Maksimali apkrova 15 kg. Skirtas tik atvėsusiems pelenams.</p><p>Matmenys: kibiro aukštis 34,3 cm (priekinės dalies aukštis 24 cm), bendras aukštis su pakelta rankena 46 cm, pagrindo skersmuo 23,5 cm, plotis su laikikliais 27 cm. Semtuvėlis: ilgis 39,5 cm, plotis 13 cm, storis 2 cm. Kibiro su semtuvėliu svoris 1,62 kg.</p><p>Komplekte: pelenų kibiras ir pelenų semtuvėlis.</p><p>Šis gaminys nėra skirtas sąlyčiui su karšta pelenais ar žarijomis. Prieš naudojimą įsitikinkite, kad pelenai visiškai atvėso. Naudokite tik pagal paskirtį. Laikykite atokiau nuo ugnies ir šilumos šaltinių. Produktas nėra žaislas – laikykite vaikams nepasiekiamoje vietoje. Maksimali apkrova: 15 kg.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Spainis ar lāpstiņu pilnībā atdzisušiem pelniem, oglēm un malkai. Spaini var izmantot arī kā ogļu vai malkas tvertni pie kamīna. Komplektā ir pelnu lāpstiņa. Spainim ir rokturis un sānu turētāji.</p><p>Spainis izgatavots no cinkota dzelzs ar pulverkrāsojumu, rokturis no nerūsējošā tērauda ar galvanisko pārklājumu. Krāsa melna ar zelta detaļām. Maksimālā slodze 15 kg. Paredzēts tikai atdzisušiem pelniem.</p><p>Izmēri: spaiņa augstums 34,3 cm (priekšējās daļas augstums 24 cm), kopējais augstums ar paceltu rokturi 46 cm, pamatnes diametrs 23,5 cm, platums ar turētājiem 27 cm. Lāpstiņa: garums 39,5 cm, platums 13 cm, biezums 2 cm. Spaiņa ar lāpstiņu svars 1,62 kg.</p><p>Komplektācija: pelnu spainis un pelnu lāpstiņa.</p><p>Šis izstrādājums nav paredzēts saskarei ar karstiem pelniem vai oglēm. Pirms lietošanas pārliecinieties, ka pelni ir pilnībā atdzisuši. Lietojiet tikai paredzētajam mērķim. Turiet tālāk no uguns un siltuma avotiem. Izstrādājums nav rotaļlieta – glabājiet bērniem nepieejamā vietā. Maksimālā slodze: 15 kg.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Ämber kühvliga täielikult jahtunud tuha, söe ja küttepuude jaoks. Ämbrit saab kasutada ka söe või küttepuude hoidmiseks kamina juures. Komplektis on tuhakühvel. Ämbril on käepide ja külgkäepidemed.</p><p>Ämber on valmistatud tsingitud rauast pulbervärvi kattega, käepide roostevabast terasest galvaanilise kattega. Värv must kuldsete detailidega. Maksimaalne koormus 15 kg. Mõeldud ainult jahtunud tuha jaoks.</p><p>Mõõdud: ämbri kõrgus 34,3 cm (esiosa kõrgus 24 cm), kogukõrgus tõstetud käepidemega 46 cm, aluse läbimõõt 23,5 cm, laius käepidemetega 27 cm. Kühvel: pikkus 39,5 cm, laius 13 cm, paksus 2 cm. Ämbri koos kühvliga kaal 1,62 kg.</p><p>Komplektis: tuhaämber ja tuhakühvel.</p><p>See toode ei ole mõeldud kokkupuuteks kuuma tuha ega hõõguvate söetükkidega. Veenduge enne kasutamist, et tuhk on täielikult jahtunud. Kasutage ainult sihtotstarbeliselt. Hoidke eemal tulest ja soojusallikatest. Toode ei ole mänguasi – hoidke lastele kättesaamatus kohas. Maksimaalne koormus: 15 kg.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Bucket with a shovel for fully cooled ash, charcoal and firewood. It can also be used as a container for charcoal or firewood next to the fireplace. An ash shovel is included. The bucket has a carry handle and side handles.</p><p>The bucket is made of galvanised iron with a powder coating, and the handle is made of stainless steel with a galvanic coating. Colour black with gold details. Maximum load 15 kg. For cold ash only.</p><p>Dimensions: bucket height 34.3 cm (front height 24 cm), total height with the handle raised 46 cm, base diameter 23.5 cm, width with handles 27 cm. Shovel: length 39.5 cm, width 13 cm, thickness 2 cm. Weight of bucket with shovel 1.62 kg.</p><p>In the box: ash bucket and ash shovel.</p><p>This product is not intended for contact with hot ash or embers. Make sure the ash has cooled completely before use. Use only for its intended purpose. Keep away from fire and heat sources. This product is not a toy – keep out of reach of children. Maximum load: 15 kg.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Pelenų siurbliai, talpos]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[CE ženklinimas]]></id>
+        <values>
+          <value><![CDATA[Nenurodyta]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Aukštis]]></id>
+        <values>
+          <value><![CDATA[34.3]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Diametras]]></id>
+        <values>
+          <value><![CDATA[23.5]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779105_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779105_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779105_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779105_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779105_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779105_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>1.800</weight>
+            <length>0.370</length>
+            <height>0.290</height>
+            <width>0.290</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039779105]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2300]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-3304]]></category-id>
+    <category-name><![CDATA[Priedai šildymo įrangai]]></category-name>
+    <title><![CDATA[Židinio įrankių rinkinys IKONKA 5 in 1 su stovu-rėmu, juodas]]></title>
+    <title-lv><![CDATA[Kamīna piederumu komplekts IKONKA 5 in 1 ar statīvu-rāmi, melns]]></title-lv>
+    <title-ee><![CDATA[Kamina tarvikute komplekt IKONKA 5 in 1 raamstatiiviga, must]]></title-ee>
+    <title-en><![CDATA[Fireplace tool set IKONKA 5-in-1 with frame stand, black]]></title-en>
+    <long-description><![CDATA[<p>Židinio įrankių rinkinys iš 5 dalių: stovas ir keturi įrankiai. Skirtas namų židinio priežiūrai, aptarnavimui ir valymui: rąstams ir žarijoms pastumti, mažiems rąstams paimti, atvėsusiems pelenams surinkti ir nušluoti. Įrankiai kabinami ant stovo kabliukų.</p><p>Stovas atviro tipo, spalva juoda. Naudoti patalpose, statyti ant stabilaus, lygaus ir nedegaus paviršiaus.</p><p>Matmenys: viso rinkinio su įrankiais 62 x 22 x 15,2 cm, stovo aukštis 53 cm, žarstyklės 55,5 x 8 cm, šepečio 55,5 x 10 cm, semtuvėlio 55,5 x 10 cm, žnyplių 55,5 x 7,5 cm. Rinkinio svoris 3,10 kg.</p><p>Komplekte: stovas, žarstyklė, žnyplės, pelenų semtuvėlis, šepetys, instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Šis rinkinys skirtas tik židinio priežiūrai ir pelenų šalinimui. Naudokite atsargiai – naudojimo metu dalys gali įkaisti. Nelieskite karštų dalių plikomis rankomis. Laikykite vaikams nepasiekiamoje vietoje.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Kamīna piederumu komplekts no 5 daļām: statīvs un četri rīki. Paredzēts mājas kamīna apkopei, apkalpošanai un tīrīšanai: pagalēm un oglēm pabīdīšanai, mazu pagaļu satveršanai, atdzisušu pelnu savākšanai un izslaucīšanai. Rīkus iekar uz statīva āķiem.</p><p>Statīvs atvērta tipa, krāsa melna. Lietot telpās, novietot uz stabilas, līdzenas un nedegošas virsmas.</p><p>Izmēri: viss komplekts ar rīkiem 62 x 22 x 15,2 cm, statīva augstums 53 cm, kruķa 55,5 x 8 cm, birstes 55,5 x 10 cm, lāpstiņas 55,5 x 10 cm, knaibļu 55,5 x 7,5 cm. Komplekta svars 3,10 kg.</p><p>Komplektācija: statīvs, kruķis, knaibles, pelnu lāpstiņa, birste, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Šis komplekts paredzēts tikai kamīna apkopei un pelnu izņemšanai. Lietojiet uzmanīgi – lietošanas laikā detaļas var sakarst. Neaiztieciet karstās daļas ar kailām rokām. Glabājiet bērniem nepieejamā vietā.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>5-osaline kamina tarvikute komplekt: statiiv ja neli tööriista. Mõeldud kodukamina hoolduseks, käsitsemiseks ja puhastamiseks: halgude ja söe nihutamiseks, väikeste halgude haaramiseks, jahtunud tuha kogumiseks ja pühkimiseks. Tööriistad riputatakse statiivi konksudele.</p><p>Statiiv on avatud tüüpi, värv must. Kasutamiseks siseruumides, asetada stabiilsele, tasasele ja mittesüttivale pinnale.</p><p>Mõõdud: kogu komplekt tööriistadega 62 x 22 x 15,2 cm, statiivi kõrgus 53 cm, kangi 55,5 x 8 cm, harja 55,5 x 10 cm, kühvli 55,5 x 10 cm, tangide 55,5 x 7,5 cm. Komplekti kaal 3,10 kg.</p><p>Komplektis: statiiv, kamina kang, tangid, tuhakühvel, hari, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. See komplekt on mõeldud ainult kamina hoolduseks ja tuha eemaldamiseks. Kasutage ettevaatlikult – kasutamise ajal võivad osad kuumeneda. Ärge puudutage kuumi osi paljaste kätega. Hoidke lastele kättesaamatus kohas.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Fireplace tool set of 5 pieces: a stand and four tools. Designed for the maintenance, handling and cleaning of a home fireplace: moving logs and embers, picking up small logs, removing and sweeping up cooled ash. The tools hang on hooks on the stand.</p><p>The stand is open-type, colour black. For indoor use, place on a stable, level, non-flammable surface.</p><p>Dimensions: whole set with tools 62 x 22 x 15.2 cm, stand height 53 cm, poker 55.5 x 8 cm, brush 55.5 x 10 cm, shovel 55.5 x 10 cm, tongs 55.5 x 7.5 cm. Set weight 3.10 kg.</p><p>In the box: stand, poker, tongs, ash shovel, brush, instruction manual.</p><p>Read the instructions before use. This set is intended only for fireplace maintenance and ash removal. Use with care – parts may become hot during use. Do not touch hot parts with bare hands. Keep out of reach of children.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Židiniams]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[CE ženklinimas]]></id>
+        <values>
+          <value><![CDATA[Nenurodyta]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Aukštis]]></id>
+        <values>
+          <value><![CDATA[53]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779020_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779020_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779020_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779020_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779020_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779020_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>3.450</weight>
+            <length>0.560</length>
+            <height>0.180</height>
+            <width>0.240</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039779020]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2304]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-3304]]></category-id>
+    <category-name><![CDATA[Priedai šildymo įrangai]]></category-name>
+    <title><![CDATA[Židinio įrankių rinkinys IKONKA 5 in 1 su atviru stovu, juodas]]></title>
+    <title-lv><![CDATA[Kamīna piederumu komplekts IKONKA 5 in 1 ar atvērtu statīvu, melns]]></title-lv>
+    <title-ee><![CDATA[Kamina tarvikute komplekt IKONKA 5 in 1 avatud statiiviga, must]]></title-ee>
+    <title-en><![CDATA[Fireplace tool set IKONKA 5-in-1 with open stand, black]]></title-en>
+    <long-description><![CDATA[<p>Židinio įrankių rinkinys iš 5 dalių: stovas ir keturi įrankiai. Skirtas namų židinio priežiūrai, aptarnavimui ir valymui: rąstams ir žarijoms pastumti, mažiems rąstams paimti, atvėsusiems pelenams surinkti ir nušluoti. Įrankiai kabinami ant stovo kabliukų.</p><p>Stovas atviro tipo, spalva juoda. Naudoti patalpose, statyti ant stabilaus, lygaus ir nedegaus paviršiaus.</p><p>Matmenys: viso rinkinio su įrankiais 61,5 x 30 x 15 cm, stovo aukštis 52,5 cm, žarstyklės 55 x 8 cm, šepečio 55 x 12 cm, semtuvėlio 55 x 10 cm, žnyplių 55 x 6 cm. Rinkinio svoris 2,56 kg.</p><p>Komplekte: stovas, žarstyklė, žnyplės, pelenų semtuvėlis, šepetys, instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Šis rinkinys skirtas tik židinio priežiūrai ir pelenų šalinimui. Naudokite atsargiai – naudojimo metu dalys gali įkaisti. Nelieskite karštų dalių plikomis rankomis. Laikykite vaikams nepasiekiamoje vietoje.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Kamīna piederumu komplekts no 5 daļām: statīvs un četri rīki. Paredzēts mājas kamīna apkopei, apkalpošanai un tīrīšanai: pagalēm un oglēm pabīdīšanai, mazu pagaļu satveršanai, atdzisušu pelnu savākšanai un izslaucīšanai. Rīkus iekar uz statīva āķiem.</p><p>Statīvs atvērta tipa, krāsa melna. Lietot telpās, novietot uz stabilas, līdzenas un nedegošas virsmas.</p><p>Izmēri: viss komplekts ar rīkiem 61,5 x 30 x 15 cm, statīva augstums 52,5 cm, kruķa 55 x 8 cm, birstes 55 x 12 cm, lāpstiņas 55 x 10 cm, knaibļu 55 x 6 cm. Komplekta svars 2,56 kg.</p><p>Komplektācija: statīvs, kruķis, knaibles, pelnu lāpstiņa, birste, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Šis komplekts paredzēts tikai kamīna apkopei un pelnu izņemšanai. Lietojiet uzmanīgi – lietošanas laikā detaļas var sakarst. Neaiztieciet karstās daļas ar kailām rokām. Glabājiet bērniem nepieejamā vietā.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>5-osaline kamina tarvikute komplekt: statiiv ja neli tööriista. Mõeldud kodukamina hoolduseks, käsitsemiseks ja puhastamiseks: halgude ja söe nihutamiseks, väikeste halgude haaramiseks, jahtunud tuha kogumiseks ja pühkimiseks. Tööriistad riputatakse statiivi konksudele.</p><p>Statiiv on avatud tüüpi, värv must. Kasutamiseks siseruumides, asetada stabiilsele, tasasele ja mittesüttivale pinnale.</p><p>Mõõdud: kogu komplekt tööriistadega 61,5 x 30 x 15 cm, statiivi kõrgus 52,5 cm, kangi 55 x 8 cm, harja 55 x 12 cm, kühvli 55 x 10 cm, tangide 55 x 6 cm. Komplekti kaal 2,56 kg.</p><p>Komplektis: statiiv, kamina kang, tangid, tuhakühvel, hari, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. See komplekt on mõeldud ainult kamina hoolduseks ja tuha eemaldamiseks. Kasutage ettevaatlikult – kasutamise ajal võivad osad kuumeneda. Ärge puudutage kuumi osi paljaste kätega. Hoidke lastele kättesaamatus kohas.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Fireplace tool set of 5 pieces: a stand and four tools. Designed for the maintenance, handling and cleaning of a home fireplace: moving logs and embers, picking up small logs, removing and sweeping up cooled ash. The tools hang on hooks on the stand.</p><p>The stand is open-type, colour black. For indoor use, place on a stable, level, non-flammable surface.</p><p>Dimensions: whole set with tools 61.5 x 30 x 15 cm, stand height 52.5 cm, poker 55 x 8 cm, brush 55 x 12 cm, shovel 55 x 10 cm, tongs 55 x 6 cm. Set weight 2.56 kg.</p><p>In the box: stand, poker, tongs, ash shovel, brush, instruction manual.</p><p>Read the instructions before use. This set is intended only for fireplace maintenance and ash removal. Use with care – parts may become hot during use. Do not touch hot parts with bare hands. Keep out of reach of children.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Židiniams]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[CE ženklinimas]]></id>
+        <values>
+          <value><![CDATA[Nenurodyta]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Aukštis]]></id>
+        <values>
+          <value><![CDATA[52.5]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779037_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779037_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779037_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779037_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779037_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779037_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>2.850</weight>
+            <length>0.510</length>
+            <height>0.070</height>
+            <width>0.270</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039779037]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2303]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-2621]]></category-id>
+    <category-name><![CDATA[Lavinamieji žaislai]]></category-name>
+    <title><![CDATA[Interaktyvus edukacinis kortelių skaitytuvas IKONKA, anglų kalba, matematika, raidės, raketos formos]]></title>
+    <title-lv><![CDATA[Interaktīvs izglītojošs kartīšu lasītājs IKONKA, angļu valoda, matemātika, burti, raķetes formā]]></title-lv>
+    <title-ee><![CDATA[Interaktiivne õppekaartide lugeja IKONKA, inglise keel, matemaatika, tähed, raketi kujuga]]></title-ee>
+    <title-en><![CDATA[Interactive educational card reader IKONKA, English, maths, letters, rocket-shaped]]></title-en>
+    <long-description><![CDATA[<p>Interaktyvus edukacinis žaislas raketos formos: įstačius kortelę, prietaisas garsiai perskaito žodį ar raidę anglų kalba. Vaikas mokosi anglų kalbos žodžių, abėcėlės raidžių ir tarimo, sudėlioja žodžius iš raidžių pagal paveikslėlį ir sprendžia matematikos užduotis. Prietaisas balsu praneša, ar raidės sudėliotos teisingai, o klaidos atveju galima bandyti dar kartą.</p><p>Įmontuotas garsiakalbis (90 dB, 3 garso lygiai, garso visiškai išjungti negalima) groja žodžius, raides ir dainas „Happy New Year“, „Jingle Bells“ ir „Happy Birthday“. LED indikatorius mėlynas veikiant, žalias skaitant kortelę, raudonas kraunant. Po 10 minučių neveikimo prietaisas išsijungia.</p><p>Techniniai duomenys: korpusas iš ABS, kortelės popierinės, spalva balta su žaliais ir oranžiniais elementais, įmontuotas akumuliatorius 300 mAh, krovimas per USB-C (270 mA), balso pranešimai anglų kalba. Skaitytuvo matmenys 22,5 x 10,5 x 2,3 cm, paveikslėlių ir matematikos kortelių 9 x 6,2 cm, raidžių ir skaičių kortelių 8 x 3,5 cm.</p><p>Komplekte: raketos formos kortelių skaitytuvas, 56 dvipusės kortelės su paveikslėliais, 56 dvipusės kortelės su matematikos veiksmais, 52 dvipusės raidžių kortelės, 21 dvipusė skaičių kortelė, USB-C laidas, laikymo maišelis, instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Žaislas netinka vaikams iki 3 metų. Mažos dalys – yra pavojus jas praryti ar užspringti. Naudokite tik prižiūrint suaugusiam asmeniui. Pakuotė nėra skirta žaidimams. Neardykite, nemeskite į ugnį ir nelaikykite aukštoje temperatūroje. Jei korpusas arba akumuliatorius yra pažeisti, nustokite naudoti žaislą.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Interaktīva izglītojoša rotaļlieta raķetes formā: ievietojot kartīti, ierīce skaļi nolasa vārdu vai burtu angļu valodā. Bērns apgūst angļu valodas vārdus, alfabēta burtus un izrunu, veido vārdus no burtiem pēc attēla un risina matemātikas uzdevumus. Ierīce ar balsi paziņo, vai burti salikti pareizi, un kļūdas gadījumā var mēģināt vēlreiz.</p><p>Iebūvētais skaļrunis (90 dB, 3 skaļuma līmeņi, skaņu pilnībā izslēgt nevar) atskaņo vārdus, burtus un dziesmas „Happy New Year”, „Jingle Bells” un „Happy Birthday”. LED indikators ir zils darbības laikā, zaļš kartītes nolasīšanas laikā, sarkans uzlādes laikā. Pēc 10 minūtēm bez darbības ierīce izslēdzas.</p><p>Tehniskie dati: korpuss no ABS, kartītes no papīra, krāsa balta ar zaļiem un oranžiem elementiem, iebūvēts akumulators 300 mAh, uzlāde caur USB-C (270 mA), balss paziņojumi angļu valodā. Lasītāja izmēri 22,5 x 10,5 x 2,3 cm, attēlu un matemātikas kartīšu 9 x 6,2 cm, burtu un ciparu kartīšu 8 x 3,5 cm.</p><p>Komplektācija: raķetes formas kartīšu lasītājs, 56 divpusējas kartītes ar attēliem, 56 divpusējas kartītes ar matemātikas darbībām, 52 divpusējas burtu kartītes, 21 divpusēja ciparu kartīte, USB-C kabelis, uzglabāšanas maisiņš, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Rotaļlieta nav piemērota bērniem līdz 3 gadu vecumam. Sīkas detaļas – pastāv norīšanas vai nosmakšanas risks. Lietojiet tikai pieaugušā uzraudzībā. Iepakojums nav paredzēts spēlēm. Neizjauciet, nemetiet ugunī un neuzglabājiet augstā temperatūrā. Ja korpuss vai akumulators ir bojāts, pārtrauciet rotaļlietas lietošanu.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Interaktiivne õppemänguasi raketi kujul: kaardi sisestamisel loeb seade sõna või tähe inglise keeles ette. Laps õpib inglise keele sõnu, tähestiku tähti ja hääldust, moodustab piltkaardil kujutatud sõnu tähtedest ning lahendab matemaatikaülesandeid. Seade teatab häälega, kas tähed on õigesti paigutatud, ja vea korral saab uuesti proovida.</p><p>Sisseehitatud kõlar (90 dB, 3 helitaset, heli täielikult välja lülitada ei saa) esitab sõnu, tähti ning laule „Happy New Year“, „Jingle Bells“ ja „Happy Birthday“. LED-märgutuli on töötamisel sinine, kaardi lugemisel roheline, laadimisel punane. Pärast 10 minutit tegevusetust lülitub seade välja.</p><p>Tehnilised andmed: korpus ABS-ist, kaardid paberist, värv valge roheliste ja oranžide elementidega, sisseehitatud aku 300 mAh, laadimine USB-C kaudu (270 mA), häälteated inglise keeles. Lugeja mõõdud 22,5 x 10,5 x 2,3 cm, pildi- ja matemaatikakaartide mõõdud 9 x 6,2 cm, tähe- ja numbrikaartide mõõdud 8 x 3,5 cm.</p><p>Komplektis: raketikujuline kaardilugeja, 56 kahepoolset piltkaarti, 56 kahepoolset matemaatikakaarti, 52 kahepoolset tähekaarti, 21 kahepoolset numbrikaarti, USB-C kaabel, hoiukott, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Mänguasi ei sobi alla 3-aastastele lastele. Väikesed osad – esineb allaneelamise või lämbumise oht. Kasutage ainult täiskasvanu järelevalve all. Pakend ei ole mõeldud mängimiseks. Ärge võtke lahti, ärge visake tulle ega hoidke kõrgel temperatuuril. Kui korpus või aku on kahjustatud, lõpetage mänguasja kasutamine.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Interactive educational toy in the shape of a rocket: when a card is inserted, the device reads the word or letter aloud in English. The child learns English words, letters of the alphabet and pronunciation, builds words from letters to match a picture card and solves maths tasks. The device announces by voice whether the letters are arranged correctly, and a wrong answer can be corrected.</p><p>The built-in speaker (90 dB, 3 volume levels, sound cannot be turned off completely) plays words, letters and the songs Happy New Year, Jingle Bells and Happy Birthday. The LED indicator is blue during operation, green when reading a card and red while charging. The device switches off after 10 minutes of inactivity.</p><p>Specifications: ABS housing, paper cards, colour white with green and orange elements, built-in 300 mAh battery, USB-C charging (270 mA), voice messages in English. Card reader dimensions 22.5 x 10.5 x 2.3 cm, picture and maths cards 9 x 6.2 cm, letter and number cards 8 x 3.5 cm.</p><p>In the box: rocket-shaped card reader, 56 double-sided picture cards, 56 double-sided maths cards, 52 double-sided letter cards, 21 double-sided number cards, USB-C cable, storage pouch, instruction manual.</p><p>Read the instructions before use. Toy not suitable for children under 3 years. Small parts – choking and swallowing hazard. Use only under adult supervision. Packaging is not intended for play. Do not disassemble, throw into fire or store at high temperature. If the housing or battery is damaged, stop using the toy.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Edukaciniai žaislai ir žaidimai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Reikalingi elementai]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Rekomend. amžius nuo]]></id>
+        <values>
+          <value><![CDATA[3]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų skaičius]]></id>
+        <values>
+          <value><![CDATA[Nenurodyta]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų tipas]]></id>
+        <values>
+          <value><![CDATA[Nėra]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Išmanus įrenginys]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779051_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779051_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779051_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779051_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779051_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779051_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.523</weight>
+            <length>0.240</length>
+            <height>0.050</height>
+            <width>0.110</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039779051]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2308]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-2621]]></category-id>
+    <category-name><![CDATA[Lavinamieji žaislai]]></category-name>
+    <title><![CDATA[Interaktyvus edukacinis kortelių skaitytuvas IKONKA su LED ekranu, 80 kortelių, atminties žaidimai]]></title>
+    <title-lv><![CDATA[Interaktīvs izglītojošs kartīšu lasītājs IKONKA ar LED displeju, 80 kartītes, atmiņas spēles]]></title-lv>
+    <title-ee><![CDATA[Interaktiivne õppekaartide lugeja IKONKA LED-ekraaniga, 80 kaarti, mälumängud]]></title-ee>
+    <title-en><![CDATA[Interactive educational card reader IKONKA with LED display, 80 cards, memory games]]></title-en>
+    <long-description><![CDATA[<p>Edukacinė žaidimų konsolė su kortelių skaitytuvu ir LED ekranu. Skirta lavinti dėmesio koncentraciją, atmintį ir reakciją. Garso pranešimai anglų kalba, galima nustatyti laikmatį (žaidimas laikui, nuo 5 s iki 1 min.).</p><p>Žaislas turi 4 režimus: Schulte režimas lavina dėmesio koncentraciją, stebėjimą ir skaičių paieškos greitį, žaidėjas atsako į užduotis; sekos atminties režimas lavina atmintį įsimenant ir atkuriant pateiktų elementų eilę; paveikslėlių atminties režimas lavina regimąją atmintį; režimas „Pataikyk į kurmį“ lavina refleksą, rankų ir akių koordinaciją bei reakcijos greitį. Garso lygis reguliuojamas dviem pakopomis.</p><p>Techniniai duomenys: korpusas iš ABS plastiko, spalva balta su pilkais elementais, įmontuotas akumuliatorius, 80 vienpusių bendrųjų žinių kortelių. Skaitytuvo aukštis 13 cm, plotis 9 cm, storis 2,5 cm, žaidimo lentos matmenys 6,5 x 6,5 cm, kortelės matmenys 8,5 x 7,5 cm. Skaitytuvo svoris 0,116 kg, rinkinio 0,269 kg.</p><p>Komplekte: kortelių skaitytuvas, USB krovimo laidas, 80 kortelių, naudojimo instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Žaislas netinka vaikams iki 3 metų. Mažos dalys – yra pavojus jas praryti ar užspringti. Naudokite tik prižiūrint suaugusiam asmeniui. Pakuotė nėra skirta žaidimams. Neardykite, nemeskite į ugnį ir nelaikykite aukštoje temperatūroje. Jei korpusas arba akumuliatorius yra pažeisti, nustokite naudoti žaislą.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Izglītojoša spēļu konsole ar kartīšu lasītāju un LED displeju. Paredzēta uzmanības koncentrēšanās, atmiņas un reakcijas trenēšanai. Balss paziņojumi angļu valodā, var iestatīt taimeri (spēle uz laiku, no 5 s līdz 1 min.).</p><p>Rotaļlietai ir 4 režīmi: Šulte režīms trenē uzmanības koncentrēšanos, vērīgumu un ciparu meklēšanas ātrumu, spēlētājs atbild uz uzdevumiem; secības atmiņas režīms trenē atmiņu, iegaumējot un atveidojot rādīto elementu secību; attēlu atmiņas režīms trenē vizuālo atmiņu; režīms „Sit kurmim” trenē refleksus, acu un roku koordināciju un reakcijas ātrumu. Skaņas līmeni var regulēt divās pakāpēs.</p><p>Tehniskie dati: korpuss no ABS plastmasas, krāsa balta ar pelēkiem elementiem, iebūvēts akumulators, 80 vienpusējas vispārīgo zināšanu kartītes. Lasītāja augstums 13 cm, platums 9 cm, biezums 2,5 cm, spēles laukuma izmēri 6,5 x 6,5 cm, kartītes izmēri 8,5 x 7,5 cm. Lasītāja svars 0,116 kg, komplekta svars 0,269 kg.</p><p>Komplektācija: kartīšu lasītājs, USB uzlādes kabelis, 80 kartītes, lietošanas instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Rotaļlieta nav piemērota bērniem līdz 3 gadu vecumam. Sīkas detaļas – pastāv norīšanas vai nosmakšanas risks. Lietojiet tikai pieaugušā uzraudzībā. Iepakojums nav paredzēts spēlēm. Neizjauciet, nemetiet ugunī un neuzglabājiet augstā temperatūrā. Ja korpuss vai akumulators ir bojāts, pārtrauciet rotaļlietas lietošanu.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Õpetlik mängukonsool kaardilugeja ja LED-ekraaniga. Mõeldud keskendumisvõime, mälu ja reaktsiooni treenimiseks. Häälteated inglise keeles, seadistatav taimer (mäng ajale, 5 s kuni 1 min).</p><p>Mänguasjal on 4 režiimi: Schulte režiim treenib keskendumist, tähelepanelikkust ja numbrite otsimise kiirust, mängija vastab ülesannetele; järjestuse mälu režiim arendab mälu esitatud elementide järjekorra meeldejätmise ja taasesitamise kaudu; pildimälu režiim treenib visuaalset mälu; režiim „Löö mutti“ arendab refleksi, silma ja käe koostööd ning reaktsioonikiirust. Helitugevust saab reguleerida kahes astmes.</p><p>Tehnilised andmed: korpus ABS-plastist, värv valge hallide elementidega, sisseehitatud aku, 80 ühepoolset üldteadmiste kaarti. Lugeja kõrgus 13 cm, laius 9 cm, paksus 2,5 cm, mängulaua mõõdud 6,5 x 6,5 cm, kaardi mõõdud 8,5 x 7,5 cm. Lugeja kaal 0,116 kg, komplekti kaal 0,269 kg.</p><p>Komplektis: kaardilugeja, USB-laadimiskaabel, 80 kaarti, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Mänguasi ei sobi alla 3-aastastele lastele. Väikesed osad – esineb allaneelamise või lämbumise oht. Kasutage ainult täiskasvanu järelevalve all. Pakend ei ole mõeldud mängimiseks. Ärge võtke lahti, ärge visake tulle ega hoidke kõrgel temperatuuril. Kui korpus või aku on kahjustatud, lõpetage mänguasja kasutamine.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Educational game console with a card reader and an LED display. Designed to train concentration, memory and reaction speed. Voice messages in English, adjustable timer (timed game, 5 s to 1 min).</p><p>The toy has 4 modes: Schulte mode trains concentration, attentiveness and the speed of finding numbers, the player answers prompts; sequential memory mode develops memory by remembering and repeating the order of displayed elements; picture memory mode trains visual memory; Whack-a-mole mode develops reflexes, hand-eye coordination and reaction speed. The volume has two levels.</p><p>Specifications: ABS plastic housing, colour white with grey elements, built-in battery, 80 single-sided general knowledge cards. Reader height 13 cm, width 9 cm, thickness 2.5 cm, game board 6.5 x 6.5 cm, card size 8.5 x 7.5 cm. Reader weight 0.116 kg, set weight 0.269 kg.</p><p>In the box: card reader, USB charging cable, 80 cards, instruction manual.</p><p>Read the instructions before use. Toy not suitable for children under 3 years. Small parts – choking and swallowing hazard. Use only under adult supervision. Packaging is not intended for play. Do not disassemble, throw into fire or store at high temperature. If the housing or battery is damaged, stop using the toy.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Edukaciniai žaislai ir žaidimai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Reikalingi elementai]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Rekomend. amžius nuo]]></id>
+        <values>
+          <value><![CDATA[3]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų skaičius]]></id>
+        <values>
+          <value><![CDATA[80]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų tipas]]></id>
+        <values>
+          <value><![CDATA[Nėra]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Išmanus įrenginys]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779044_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779044_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779044_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779044_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779044_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039779044_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.343</weight>
+            <length>0.112</length>
+            <height>0.067</height>
+            <width>0.112</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039779044]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2309]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-2621]]></category-id>
+    <category-name><![CDATA[Lavinamieji žaislai]]></category-name>
+    <title><![CDATA[Pliušinis žvejybos žaidimas IKONKA su meškere, 15 žuvyčių, 5 puodeliais ir kilimėliu-krepšiu]]></title>
+    <title-lv><![CDATA[Plīša makšķerēšanas spēle IKONKA ar makšķeri, 15 zivtiņām, 5 krūzītēm un paklājiņu-somu]]></title-lv>
+    <title-ee><![CDATA[Plüüsist kalapüügimäng IKONKA õngega, 15 kalaga, 5 tassiga ning matt-kotiga]]></title-ee>
+    <title-en><![CDATA[Plush fishing game IKONKA with fishing rod, 15 fish, 5 cups and play mat bag]]></title-en>
+    <long-description><![CDATA[<p>Pliušinis žvejybos žaidimas su meškere, žuvytėmis, spalvotais puodeliais ir kilimėliu, kuris susuktas virsta krepšiu su rankenomis. Meškerės masalas ir žuvytės jungiami lipukais. Žaidimo motyvas – vandenynas.</p><p>Žaidžiant gaudomos žuvytės, jos rūšiuojamos pagal spalvas ir dedamos į puodelius. Puodeliai sunumeruoti nuo 1 iki 5, jų dugne yra skirtingos formos (gėlė, žvaigždė, trikampis, kvadratas, šešiakampis).</p><p>Techniniai duomenys: medžiaga poliesteris ir PP medvilnė (poliesterio pluoštas), spalva įvairiaspalvė. Žuvytės dydis 8 x 3,2 x 2,2 cm, kilimėlis išskleistas 30 x 45 cm, sulankstytas krepšys 30 x 22,5 cm (aukštis su rankenomis 35,5 cm), puodelių skersmenys 6, 6,4, 6,7, 7 ir 7,5 cm. Žaislo svoris 0,18 kg. Valyti minkštu šepetėliu arba drėgna šluoste, rekomenduojama plauti rankomis žemesnėje nei 30 °C temperatūroje. Rekomenduojamas amžius nuo 18 mėnesių (žr. saugos informaciją).</p><p>Komplekte: pliušinė meškerė su lipniu masalu, 15 pliušinių žuvyčių, 5 plastikiniai spalvoti puodeliai, kilimėlis-krepšys, instrukcija.</p><p>Prieš naudojant susipažinkite su naudojimo instrukcija. Žaislas netinka vaikams, jaunesniems nei 18 mėnesių. Naudokite tik prižiūrint suaugusiam asmeniui. Negalima dėti žaislo dalių į burną. Pakuotė nėra skirta žaidimams. Nenaudokite, jei žaislas yra pažeistas. Laikykite atokiau nuo ugnies ir šilumos šaltinių.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Plīša makšķerēšanas spēle ar makšķeri, zivtiņām, krāsainām krūzītēm un paklājiņu, ko var sakārtot somā ar rokturiem. Makšķeres ēsma un zivtiņas savienojas ar līplenti. Spēles motīvs – okeāns.</p><p>Spēlē tiek zvejotas zivtiņas, tās šķirotas pēc krāsām un liktas krūzītēs. Krūzītes ir sanumurētas no 1 līdz 5, to apakšā ir dažādas formas (zieds, zvaigzne, trīsstūris, kvadrāts, sešstūris).</p><p>Tehniskie dati: materiāls poliesters un PP kokvilna (poliestera šķiedra), krāsa daudzkrāsaina. Zivtiņas izmērs 8 x 3,2 x 2,2 cm, paklājiņš izklāts 30 x 45 cm, salocīta soma 30 x 22,5 cm (augstums ar rokturiem 35,5 cm), krūzīšu diametri 6, 6,4, 6,7, 7 un 7,5 cm. Rotaļlietas svars 0,18 kg. Tīrīt ar mīkstu birstīti vai mitru lupiņu, ieteicams mazgāt ar rokām temperatūrā zem 30 °C. Ieteicamais vecums no 18 mēnešiem (skatiet drošības informāciju).</p><p>Komplektācija: plīša makšķere ar līpošu ēsmu, 15 plīša zivtiņas, 5 plastmasas krāsainas krūzītes, paklājiņš-soma, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Rotaļlieta nav piemērota bērniem līdz 18 mēnešu vecumam. Lietojiet tikai pieaugušā uzraudzībā. Nelieciet rotaļlietas daļas mutē. Iepakojums nav paredzēts spēlēm. Nelietojiet, ja rotaļlieta ir bojāta. Turiet tālāk no uguns un siltuma avotiem.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Plüüsist kalapüügimäng õngega, kaladega, värviliste tassidega ja matiga, mis muutub kokkupandult kandekäepidemetega kotiks. Õnge sööt ja kalad kinnituvad takjakinnisega. Mängu teema on ookean.</p><p>Mängus püütakse kalu, sorteeritakse neid värvi järgi ja pannakse tassidesse. Tassid on nummerdatud 1 kuni 5, nende põhjal on erineva kujuga mustrid (lill, täht, kolmnurk, ruut, kuusnurk).</p><p>Tehnilised andmed: materjal polüester ja PP-vatt (polüestrikiud), värv mitmevärviline. Kala mõõdud 8 x 3,2 x 2,2 cm, matt lahti 30 x 45 cm, kokkupandud kott 30 x 22,5 cm (kõrgus käepidemetega 35,5 cm), tasside läbimõõdud 6, 6,4, 6,7, 7 ja 7,5 cm. Mänguasja kaal 0,18 kg. Puhastada pehme harja või niiske lapiga, soovitatav käsipesu temperatuuril alla 30 °C. Soovitatav vanus alates 18 kuust (vt ohutusteavet).</p><p>Komplektis: plüüsist õng takjasöödaga, 15 plüüskala, 5 värvilist plasttassi, matt-kott, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Mänguasi ei sobi alla 18 kuu vanustele lastele. Kasutage ainult täiskasvanu järelevalve all. Ärge pange mänguasja osi suhu. Pakend ei ole mõeldud mängimiseks. Ärge kasutage, kui mänguasi on kahjustatud. Hoidke eemal tulest ja soojusallikatest.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Plush fishing game with a fishing rod, fish, coloured cups and a play mat that folds into a bag with handles. The rod bait and the fish attach with hook-and-loop fasteners. The mat has an ocean theme.</p><p>In the game the fish are caught, sorted by colour and placed in the cups. The cups are numbered 1 to 5 and have different shapes on the bottom (flower, star, triangle, square, hexagon).</p><p>Specifications: polyester and PP cotton (polyester fibre), multicoloured. Fish size 8 x 3.2 x 2.2 cm, mat unfolded 30 x 45 cm, folded bag 30 x 22.5 cm (height with handles 35.5 cm), cup diameters 6, 6.4, 6.7, 7 and 7.5 cm. Toy weight 0.18 kg. Clean with a soft brush or a damp cloth; hand washing below 30 °C is recommended. Recommended age from 18 months (see safety notice).</p><p>In the box: plush fishing rod with hook-and-loop bait, 15 plush fish, 5 coloured plastic cups, play mat bag, instruction manual.</p><p>Read the instructions before use. Toy not suitable for children under 18 months. Use only under adult supervision. Do not put toy parts in the mouth. Packaging is not intended for play. Do not use if the toy is damaged. Keep away from fire and heat sources.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Lavinamieji žaislai ir žaidimai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Reikalingi elementai]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Rekomend. amžius nuo]]></id>
+        <values>
+          <value><![CDATA[1.5]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų skaičius]]></id>
+        <values>
+          <value><![CDATA[Nenurodyta]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų tipas]]></id>
+        <values>
+          <value><![CDATA[Nėra]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Išmanus įrenginys]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778696_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778696_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778696_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778696_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778696_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778696_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.254</weight>
+            <length>0.160</length>
+            <height>0.090</height>
+            <width>0.150</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039778696]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2354]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-2621]]></category-id>
+    <category-name><![CDATA[Lavinamieji žaislai]]></category-name>
+    <title><![CDATA[Sensorinis pliušinis avilys su 5 bitutėmis IKONKA, barškutis, pypsukas, šiugždantys sparnai]]></title>
+    <title-lv><![CDATA[Sensorais plīša strops ar 5 bitītēm IKONKA, grabulis, pīkstulis, čaukstošie spārniņi]]></title-lv>
+    <title-ee><![CDATA[Sensoorne plüüsist mesilaspesa IKONKA 5 mesilasega, kõristi, piiksuti ja krabisevate tiibadega]]></title-ee>
+    <title-en><![CDATA[Sensory plush beehive IKONKA with 5 bees, rattle, squeaker and crinkly wings]]></title-en>
+    <long-description><![CDATA[<p>Minkštas pliušinis avilys su penkiomis bitutėmis – sensorinis žaislas su rankena. Bitutės turi šiugždančius sparnelius, jas galima įdėti į avilį pro angą ir išimti, avilys užsegamas lipuku. Avilio dugnas ir stogelis sustandinti.</p><p>Dvi bitutės turi barškutį, dvi pypsuką, viena šiugždančią foliją. Ant avilio durelių yra veidrodėlis, šone langelis.</p><p>Techniniai duomenys: medžiaga pliušas ir PP medvilnė (poliesterio pluoštas), spalva geltona su juodais, žaliais ir baltais elementais. Avilio matmenys 15 x 15 cm, aukštis su rankena 18 cm, pagrindinės angos matmenys 8,5 x 8,5 cm, bitutės matmenys 6,5 x 4,5 cm (aukštis su sparnais 7,5 cm). Žaislo svoris 0,16 kg. Valyti minkštu šepetėliu arba drėgna šluoste, rekomenduojama plauti rankomis žemesnėje nei 30 °C temperatūroje. Rekomenduojamas amžius nuo 18 mėnesių (žr. saugos informaciją).</p><p>Komplekte: pliušinis avilys, 5 pliušinės bitutės, instrukcija.</p><p>Prieš naudojant susipažinkite su naudojimo instrukcija. Žaislas netinka vaikams, jaunesniems nei 18 mėnesių. Naudokite tik prižiūrint suaugusiam asmeniui. Negalima dėti žaislo dalių į burną. Pakuotė nėra skirta žaidimams. Nenaudokite, jei žaislas yra pažeistas. Laikykite atokiau nuo ugnies ir šilumos šaltinių.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Mīksts plīša strops ar piecām bitītēm – sensorā rotaļlieta ar rokturi. Bitītēm ir čaukstoši spārniņi, tās var ielikt stropā pa atveri un izņemt, strops aizveras ar līplenti. Stropa apakša un jumtiņš ir nostiprināti.</p><p>Divām bitītēm ir grabulis, divām pīkstulis, vienai čaukstoša folija. Uz stropa durtiņām ir spogulītis, sānos logs.</p><p>Tehniskie dati: materiāls plīšs un PP kokvilna (poliestera šķiedra), krāsa dzeltena ar melniem, zaļiem un baltiem elementiem. Stropa izmēri 15 x 15 cm, augstums ar rokturi 18 cm, galvenās atveres izmēri 8,5 x 8,5 cm, bitītes izmēri 6,5 x 4,5 cm (augstums ar spārniņiem 7,5 cm). Rotaļlietas svars 0,16 kg. Tīrīt ar mīkstu birstīti vai mitru lupiņu, ieteicams mazgāt ar rokām temperatūrā zem 30 °C. Ieteicamais vecums no 18 mēnešiem (skatiet drošības informāciju).</p><p>Komplektācija: plīša strops, 5 plīša bitītes, instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Rotaļlieta nav piemērota bērniem līdz 18 mēnešu vecumam. Lietojiet tikai pieaugušā uzraudzībā. Nelieciet rotaļlietas daļas mutē. Iepakojums nav paredzēts spēlēm. Nelietojiet, ja rotaļlieta ir bojāta. Turiet tālāk no uguns un siltuma avotiem.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Pehme plüüsist mesilaspesa viie mesilasega – sensoorne mänguasi käepidemega. Mesilastel on krabisevad tiivad, neid saab avause kaudu pessa panna ja välja võtta, pesa suletakse takjakinnisega. Pesa põhi ja katus on jäigastatud.</p><p>Kahel mesilasel on kõrisis, kahel piiksuti, ühel krabisev kile. Pesa uksel on peegel, küljel aken.</p><p>Tehnilised andmed: materjal plüüs ja PP-vatt (polüestrikiud), värv kollane mustade, roheliste ja valgete elementidega. Pesa mõõdud 15 x 15 cm, kõrgus käepidemega 18 cm, peamise ava mõõdud 8,5 x 8,5 cm, mesilase mõõdud 6,5 x 4,5 cm (kõrgus tiibadega 7,5 cm). Mänguasja kaal 0,16 kg. Puhastada pehme harja või niiske lapiga, soovitatav käsipesu temperatuuril alla 30 °C. Soovitatav vanus alates 18 kuust (vt ohutusteavet).</p><p>Komplektis: plüüsist mesilaspesa, 5 plüüsist mesilast, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Mänguasi ei sobi alla 18 kuu vanustele lastele. Kasutage ainult täiskasvanu järelevalve all. Ärge pange mänguasja osi suhu. Pakend ei ole mõeldud mängimiseks. Ärge kasutage, kui mänguasi on kahjustatud. Hoidke eemal tulest ja soojusallikatest.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Soft plush beehive with five bees – a sensory toy with a handle. The bees have crinkly wings, can be put into the hive through the opening and taken out, and the hive closes with hook-and-loop fastener. The bottom and the roof of the hive are stiffened.</p><p>Two bees contain a rattle, two a squeaker and one crinkly foil. The hive door has a small mirror and there is a window on the side.</p><p>Specifications: plush and PP cotton (polyester fibre), colour yellow with black, green and white elements. Hive size 15 x 15 cm, height with handle 18 cm, main opening 8.5 x 8.5 cm, bee size 6.5 x 4.5 cm (height with wings 7.5 cm). Toy weight 0.16 kg. Clean with a soft brush or a damp cloth; hand washing below 30 °C is recommended. Recommended age from 18 months (see safety notice).</p><p>In the box: plush beehive, 5 plush bees, instruction manual.</p><p>Read the instructions before use. Toy not suitable for children under 18 months. Use only under adult supervision. Do not put toy parts in the mouth. Packaging is not intended for play. Do not use if the toy is damaged. Keep away from fire and heat sources.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Lavinamieji žaislai ir žaidimai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Reikalingi elementai]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Rekomend. amžius nuo]]></id>
+        <values>
+          <value><![CDATA[1.5]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų skaičius]]></id>
+        <values>
+          <value><![CDATA[6]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų tipas]]></id>
+        <values>
+          <value><![CDATA[Nėra]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Išmanus įrenginys]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778689_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778689_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778689_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778689_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778689_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778689_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.302</weight>
+            <length>0.160</length>
+            <height>0.140</height>
+            <width>0.150</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039778689]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2355]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-2621]]></category-id>
+    <category-name><![CDATA[Lavinamieji žaislai]]></category-name>
+    <title><![CDATA[Sensorinis pliušinių daržovių rinkinys IKONKA krepšelyje, barškutis, pypsukas, šiugždanti folija]]></title>
+    <title-lv><![CDATA[Sensorais plīša dārzeņu komplekts IKONKA grozā, grabulis, pīkstulis, čaukstoša folija]]></title-lv>
+    <title-ee><![CDATA[Sensoorne plüüsist köögiviljakomplekt IKONKA korvis, kõristi, piiksuti ja krabiseva kilega]]></title-ee>
+    <title-en><![CDATA[Sensory plush vegetable set IKONKA in a basket, with rattle, squeaker and crinkly foil]]></title-en>
+    <long-description><![CDATA[<p>Sensorinis pliušinis daržas krepšelyje: 7 pliušinės daržovės ir kiti elementai bei 3 daržovės su šiugždančia folija. Elementus galima traukti, perdėti ir vėl dėti į krepšelio angas, kurios primena dirvožemį.</p><p>Musmirė turi barškutį, saulėgrąža – pypsuką, trys daržovės šiugžda. Krepšelyje įmontuotas veidrodėlis (3,8 x 3,8 cm).</p><p>Techniniai duomenys: medžiaga pliušas ir PP medvilnė, spalva įvairiaspalvė. Krepšelis sulankstytas 20 x 15 x 8,5 cm, išskleistas 20 x 15 x 23 cm, angų daržovėms gylis 6 cm, skersmuo 3,5 x 3,5 cm. Krepšelis su rankena užsegamas lipukais. Rekomenduojama plauti rankomis žemesnėje nei 30 °C temperatūroje. Rekomenduojamas amžius nuo 6 mėnesių. Žaislo svoris 0,417 kg su pakuote.</p><p>Komplekte: krepšelis su rankena ir lipukais, pliušinės daržovės (brokolis, musmirė, saulėgrąža, šakelė, pomidoras, morka, burokėlis), daržovės su šiugždančia folija (pomidoras, moliūgas, kopūstas), instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Žaislas netinka vaikams, jaunesniems nei 6 mėnesių. Naudokite tik prižiūrint suaugusiam asmeniui. Nedėkite žaislo dalių į burną. Pakuotė nėra skirta žaidimams. Nenaudokite žaislo, jei jis yra pažeistas. Laikykite atokiau nuo ugnies ir šilumos šaltinių.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Sensorais plīša dārzs grozā: 7 plīša dārzeņi un citi elementi un 3 dārzeņi ar čaukstošu foliju. Elementus var vilkt ārā, pārlikt un atkal likt grozā ierīkotajās atverēs, kas atgādina augsni.</p><p>Mušmirei ir grabulis, saulespuķei pīkstulis, trīs dārzeņi čaukst. Grozā iebūvēts spogulītis (3,8 x 3,8 cm).</p><p>Tehniskie dati: materiāls plīšs un PP kokvilna, krāsa daudzkrāsaina. Grozs salocīts 20 x 15 x 8,5 cm, izvērsts 20 x 15 x 23 cm, dārzeņu atveru dziļums 6 cm, izmērs 3,5 x 3,5 cm. Grozs ar rokturi aizveras ar līplenti. Ieteicams mazgāt ar rokām temperatūrā zem 30 °C. Ieteicamais vecums no 6 mēnešiem. Rotaļlietas svars 0,417 kg ar iepakojumu.</p><p>Komplektācija: grozs ar rokturi un līplenti, plīša dārzeņi (brokolis, mušmire, saulespuķe, zariņš, tomāts, burkāns, biete), dārzeņi ar čaukstošu foliju (tomāts, ķirbis, kāposts), instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Rotaļlieta nav piemērota bērniem līdz 6 mēnešu vecumam. Lietojiet tikai pieaugušā uzraudzībā. Nelieciet rotaļlietas daļas mutē. Iepakojums nav paredzēts spēlēm. Nelietojiet rotaļlietu, ja tā ir bojāta. Turiet tālāk no uguns un siltuma avotiem.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Sensoorne plüüsist köögiviljaaed korvis: 7 plüüsist köögivilja ja muud elementi ning 3 krabiseva kilega köögivilja. Elemente saab välja tõmmata, ümber tõsta ja uuesti korvi avadesse panna, mis meenutavad mulda.</p><p>Kärbseseenel on kõrisis, päevalillel piiksuti, kolm köögivilja krabisevad. Korvi on sisse ehitatud peegel (3,8 x 3,8 cm).</p><p>Tehnilised andmed: materjal plüüs ja PP-vatt, värv mitmevärviline. Korv kokkupandult 20 x 15 x 8,5 cm, lahti 20 x 15 x 23 cm, köögiviljaavade sügavus 6 cm, mõõt 3,5 x 3,5 cm. Käepidemega korv suletakse takjakinnisega. Soovitatav käsipesu temperatuuril alla 30 °C. Soovitatav vanus alates 6 kuust. Mänguasja kaal 0,417 kg koos pakendiga.</p><p>Komplektis: käepidemega korv takjakinnistega, plüüsist köögiviljad (brokoli, kärbseseen, päevalill, oksake, tomat, porgand, peet), krabiseva kilega köögiviljad (tomat, kõrvits, kapsas), kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Mänguasi ei sobi alla 6 kuu vanustele lastele. Kasutage ainult täiskasvanu järelevalve all. Ärge pange mänguasja osi suhu. Pakend ei ole mõeldud mängimiseks. Ärge kasutage mänguasja, kui see on kahjustatud. Hoidke eemal tulest ja soojusallikatest.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Sensory plush garden in a basket: 7 plush vegetables and other elements plus 3 vegetables with crinkly foil. The pieces can be pulled out, moved around and put back into the openings in the basket, which resemble soil.</p><p>The fly agaric mushroom has a rattle, the sunflower a squeaker, and three vegetables crinkle. A mirror (3.8 x 3.8 cm) is built into the basket.</p><p>Specifications: plush and PP cotton, multicoloured. Basket folded 20 x 15 x 8.5 cm, unfolded 20 x 15 x 23 cm, vegetable openings 6 cm deep and 3.5 x 3.5 cm. The basket has a handle and closes with hook-and-loop fasteners. Hand washing below 30 °C is recommended. Recommended age from 6 months. Toy weight 0.417 kg with packaging.</p><p>In the box: basket with handle and hook-and-loop fasteners, plush vegetables (broccoli, fly agaric, sunflower, twig, tomato, carrot, beetroot), vegetables with crinkly foil (tomato, pumpkin, cabbage), instruction manual.</p><p>Read the instructions before use. Toy not suitable for children under 6 months. Use only under adult supervision. Do not put toy parts in the mouth. Packaging is not intended for play. Do not use the toy if it is damaged. Keep away from fire and heat sources.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Lavinamieji žaislai ir žaidimai]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Reikalingi elementai]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Rekomend. amžius nuo]]></id>
+        <values>
+          <value><![CDATA[0.5]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų skaičius]]></id>
+        <values>
+          <value><![CDATA[10]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų tipas]]></id>
+        <values>
+          <value><![CDATA[Nėra]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Išmanus įrenginys]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778672_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778672_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778672_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778672_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778672_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778672_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.417</weight>
+            <length>0.210</length>
+            <height>0.110</height>
+            <width>0.170</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039778672]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2356]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-2627]]></category-id>
+    <category-name><![CDATA[Žaislai berniukams]]></category-name>
+    <title><![CDATA[Interaktyvus kaskadininko motociklas IKONKA su 360° apsisukimais ir šviesomis, 2 x AA]]></title>
+    <title-lv><![CDATA[Interaktīvs trika motocikls IKONKA ar 360° apgriezieniem un gaismām, 2 x AA]]></title-lv>
+    <title-ee><![CDATA[Interaktiivne trikimootorratas IKONKA 360° pööretega ja tuledega, 2 x AA]]></title-ee>
+    <title-en><![CDATA[Interactive stunt motorcycle IKONKA with 360° spins and lights, 2 x AA]]></title-en>
+    <long-description><![CDATA[<p>Interaktyvus žaislinis motociklas, kuris važiuoja pats. Įjungus antrą režimą motociklas važiuoja pirmyn ir apsisuka 360 laipsnių kampu. Pirmame ir antrame režime įsijungia šviesos (žalia, raudona, mėlyna). Važiavimo kryptį galima pakeisti pakėlus motociklą, o norint sustabdyti užtenka jį pakelti.</p><p>Režimai: 1 – šviesos, 2 – šviesos, akrobatika ir transformacija. Skirtas naudoti patalpose, ant lygių ir kietų paviršių.</p><p>Techniniai duomenys: medžiaga plastikas, spalva pilka su raudonais, mėlynais ir geltonais elementais. Matmenys (ilgis x aukštis x plotis) 24 x 11 x 7,8 cm, išskleisto 24 x 11 x 16 cm, vairo plotis 7 cm, sėdynės plotis 5 cm, ratų skersmuo 6 cm. Motociklo svoris 0,42 kg. Maitinimas 2 x AA baterijos (nėra komplekte).</p><p>Komplekte: interaktyvus motociklas, naudojimo instrukcija.</p><p>Prieš naudojimą susipažinkite su naudojimo instrukcija. Žaislas netinka vaikams iki 3 metų. Mažos dalys – yra pavojus jas nuryti ar užspringti. Naudoti tik prižiūrint suaugusiam asmeniui. Pakuotė nėra skirta žaidimams. Važiuojant ir atliekant 360° apsisukimus, išlaikykite saugų atstumą nuo veido, akių ir plaukų. Baterijas keisti gali tik suaugusieji. Nemaišykite naujų ir išnaudotų baterijų, taip pat skirtingų tipų baterijų. Nenaudokite, jei žaislas yra pažeistas.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Interaktīvs rotaļu motocikls, kas brauc pats. Ieslēdzot otro režīmu, motocikls brauc uz priekšu un apgriežas par 360 grādiem. Pirmajā un otrajā režīmā iedegas gaismas (zaļa, sarkana, zila). Braukšanas virzienu var mainīt, paceļot motociklu, un, lai to apturētu, pietiek to pacelt.</p><p>Režīmi: 1 – gaismas, 2 – gaismas, akrobātika un transformācija. Paredzēts lietošanai telpās uz līdzenām un cietām virsmām.</p><p>Tehniskie dati: materiāls plastmasa, krāsa pelēka ar sarkaniem, ziliem un dzelteniem elementiem. Izmēri (garums x augstums x platums) 24 x 11 x 7,8 cm, izvērsts 24 x 11 x 16 cm, stūres platums 7 cm, sēdekļa platums 5 cm, riteņa diametrs 6 cm. Motocikla svars 0,42 kg. Barošana 2 x AA baterijas (nav komplektā).</p><p>Komplektācija: interaktīvs motocikls, lietošanas instrukcija.</p><p>Pirms lietošanas iepazīstieties ar lietošanas instrukciju. Rotaļlieta nav piemērota bērniem līdz 3 gadu vecumam. Sīkas detaļas – pastāv norīšanas vai nosmakšanas risks. Lietojiet tikai pieaugušā uzraudzībā. Iepakojums nav paredzēts spēlēm. Braukšanas un 360° apgriezienu laikā turiet drošu attālumu no sejas, acīm un matiem. Baterijas drīkst mainīt tikai pieaugušie. Nejauciet jaunas un lietotas baterijas, kā arī dažāda veida baterijas. Nelietojiet, ja rotaļlieta ir bojāta.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Interaktiivne mängumootorratas, mis sõidab ise. Teise režiimi sisselülitamisel sõidab mootorratas edasi ja pöörab end 360 kraadi. Esimeses ja teises režiimis süttivad tuled (roheline, punane, sinine). Sõidusuunda saab muuta mootorratast tõstes ja peatamiseks piisab selle üles tõstmisest.</p><p>Režiimid: 1 – tuled, 2 – tuled, akrobaatika ja kokkuvolditavus. Mõeldud kasutamiseks siseruumides tasastel ja kõvadel pindadel.</p><p>Tehnilised andmed: materjal plast, värv hall punaste, siniste ja kollaste elementidega. Mõõdud (pikkus x kõrgus x laius) 24 x 11 x 7,8 cm, lahtivolditult 24 x 11 x 16 cm, juhtraua laius 7 cm, istme laius 5 cm, ratta läbimõõt 6 cm. Mootorratta kaal 0,42 kg. Toide 2 x AA patareid (ei kuulu komplekti).</p><p>Komplektis: interaktiivne mootorratas, kasutusjuhend.</p><p>Enne kasutamist tutvuge kasutusjuhendiga. Mänguasi ei sobi alla 3-aastastele lastele. Väikesed osad – esineb allaneelamise või lämbumise oht. Kasutage ainult täiskasvanu järelevalve all. Pakend ei ole mõeldud mängimiseks. Sõidu ja 360° pöörete ajal hoidke ohutut kaugust näost, silmadest ja juustest. Patareisid tohivad vahetada ainult täiskasvanud. Ärge segage uusi ja kasutatud patareisid ega erinevat tüüpi patareisid. Ärge kasutage, kui mänguasi on kahjustatud.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Interactive toy motorcycle that drives by itself. When the second mode is switched on, the motorcycle drives forward and spins 360 degrees. In the first and second mode the lights (green, red, blue) come on. The direction of travel can be changed by lifting the motorcycle, and lifting it also stops it.</p><p>Modes: 1 – lights, 2 – lights, stunts and folding. Intended for indoor use on flat, hard surfaces.</p><p>Specifications: plastic, colour grey with red, blue and yellow elements. Dimensions (length x height x width) 24 x 11 x 7.8 cm, unfolded 24 x 11 x 16 cm, handlebar width 7 cm, seat width 5 cm, wheel diameter 6 cm. Motorcycle weight 0.42 kg. Power: 2 x AA batteries (not included).</p><p>In the box: interactive motorcycle, instruction manual.</p><p>Read the instructions before use. Toy not suitable for children under 3 years. Small parts – choking and swallowing hazard. Use only under adult supervision. Packaging is not intended for play. While driving and performing 360° spins, keep a safe distance from the face, eyes and hair. Batteries must be replaced by adults only. Do not mix new and used batteries or different types of batteries. Do not use if the toy is damaged.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></manufacturer-address>
+    <manufacturer-email><![CDATA[kik.zakupy@ikonka.eu]]></manufacturer-email>
+    <representative-name><![CDATA[Kik Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa]]></representative-name>
+    <representative-address><![CDATA[Al. 1000-lecia Państwa Polskiego 8, 15-111 Białystok, PL]]></representative-address>
+    <representative-email><![CDATA[kik.zakupy@ikonka.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[IKONKA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Motociklas]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Reikalingi elementai]]></id>
+        <values>
+          <value><![CDATA[Taip]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Rekomend. amžius nuo]]></id>
+        <values>
+          <value><![CDATA[3]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų skaičius]]></id>
+        <values>
+          <value><![CDATA[1]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Elementų tipas]]></id>
+        <values>
+          <value><![CDATA[AA]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Išmanus įrenginys]]></id>
+        <values>
+          <value><![CDATA[Ne]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778665_s1.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778665_s2.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778665_s3.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778665_s4.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778665_s5.jpg</url></image>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/5903039778665_s6.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>0.472</weight>
+            <length>0.240</length>
+            <height>0.090</height>
+            <width>0.120</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[5903039778665]]></barcode></barcodes>
+              <supplier-code><![CDATA[KX2357]]></supplier-code>
+            </attributes>
+          </modification>
+        </modifications>
+      </colour>
+    </colours>
+  </product>
+  <product>
+    <category-id><![CDATA[JT-4100]]></category-id>
+    <category-name><![CDATA[Kepimo indai, popierius, formos]]></category-name>
+    <title><![CDATA[Kepimo skarda Hendi 808207, aliuminis, 60 x 40 cm, 3 briaunos]]></title>
+    <title-lv><![CDATA[Cepešanas plāts Hendi 808207, alumīnijs, 60 x 40 cm, 3 malas]]></title-lv>
+    <title-ee><![CDATA[Küpsetusplaat Hendi 808207, alumiinium, 60 x 40 cm, 3 serva]]></title-ee>
+    <title-en><![CDATA[Baking tray Hendi 808207, aluminium, 60 x 40 cm, 3 rims]]></title-en>
+    <long-description><![CDATA[<p>Hendi aliumininė kepimo skarda, skirta kepti duoną, pyragus ir kitus kepinius. Lygus paviršius leidžia patogiai paruošti ir kepti įvairius gaminius.</p><p>Skarda turi tris iškeltus kraštus, o ją galima naudoti orkaitėje.</p><p>Gaminta iš aliuminio, todėl lengva ir patogi naudoti kasdien.</p><p>Specifikacijos: matmenys 600 x 400 mm, aukštis 18 mm, medžiaga aliuminis, gamintojo kodas 808207.</p><p>Komplekte: kepimo skarda, instrukcija lenkų kalba.</p>]]></long-description>
+    <long-description-lv><![CDATA[<p>Hendi alumīnija cepešanas plāts maizes, kūku un citu izcepumu gatavošanai. Gluda virsma ļauj ērti sagatavot un cept dažādus izstrādājumus.</p><p>Plātij ir trīs paaugstinātas malas, un to var izmantot cepeškrāsnī.</p><p>Izgatavota no alumīnija, tāpēc ir viegla un ērti lietojama ikdienā.</p><p>Specifikācijas: izmēri 600 x 400 mm, augstums 18 mm, materiāls alumīnijs, ražotāja kods 808207.</p><p>Komplektā: cepešanas plāts, instrukcija poļu valodā.</p>]]></long-description-lv>
+    <long-description-ee><![CDATA[<p>Hendi alumiiniumist küpsetusplaat leiva, kookide ja muude küpsetiste valmistamiseks. Sile pind võimaldab mugavalt valmistada ja küpsetada erinevaid tooteid.</p><p>Plaadil on kolm kõrgendatud serva ja seda saab kasutada ahjus.</p><p>Valmistatud alumiiniumist, seega on kerge ja igapäevaselt mugav kasutada.</p><p>Tehnilised andmed: mõõtmed 600 x 400 mm, kõrgus 18 mm, materjal alumiinium, tootja kood 808207.</p><p>Komplektis: küpsetusplaat, poolakeelne juhend.</p>]]></long-description-ee>
+    <long-description-en><![CDATA[<p>Hendi aluminium baking tray for making bread, cakes and other baked goods. The smooth surface makes it easy to prepare and bake a variety of products.</p><p>The tray has three raised rims and can be used in an oven.</p><p>It is made of aluminium, so it is light and convenient for everyday use.</p><p>Specifications: dimensions 600 x 400 mm, height 18 mm, material aluminium, manufacturer code 808207.</p><p>In the box: baking tray, instruction in Polish.</p>]]></long-description-en>
+    <manufacturer-name><![CDATA[HENDI B.V.]]></manufacturer-name>
+    <manufacturer-address><![CDATA[Innovatielaan 6, 6745 XW De Klomp, Netherlands]]></manufacturer-address>
+    <manufacturer-email><![CDATA[hendi@hendi.eu]]></manufacturer-email>
+    <representative-name><![CDATA[HENDI B.V.]]></representative-name>
+    <representative-address><![CDATA[Innovatielaan 6, 6745 XW De Klomp, Netherlands]]></representative-address>
+    <representative-email><![CDATA[hendi@hendi.eu]]></representative-email>
+    <properties>
+      <property>
+        <id><![CDATA[Prekės ženklas]]></id>
+        <values>
+          <value><![CDATA[Hendi]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Tipas]]></id>
+        <values>
+          <value><![CDATA[Kepimo skardos]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Medžiaga]]></id>
+        <values>
+          <value><![CDATA[Aliuminis]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Ilgis]]></id>
+        <values>
+          <value><![CDATA[60]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Plotis]]></id>
+        <values>
+          <value><![CDATA[40]]></value>
+        </values>
+      </property>
+      <property>
+        <id><![CDATA[Aukštis]]></id>
+        <values>
+          <value><![CDATA[1.8]]></value>
+        </values>
+      </property>
+    </properties>
+    <colours>
+      <colour>
+        <images>
+          <image><url>https://raw.githubusercontent.com/mrrolis123-afk/jurtela-img/main/8711369808207_s1.jpg</url></image>
+        </images>
+        <modifications>
+          <modification>
+            <weight>5.000</weight>
+            <length>0.274</length>
+            <height>0.164</height>
+            <width>0.274</width>
+            <attributes>
+              <barcodes><barcode><![CDATA[8711369808207]]></barcode></barcodes>
+              <supplier-code><![CDATA[HP-1003219]]></supplier-code>
             </attributes>
           </modification>
         </modifications>
